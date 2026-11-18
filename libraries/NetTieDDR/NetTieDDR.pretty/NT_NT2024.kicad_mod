@@ -1,0 +1,77 @@
+(footprint "NT_NT2024"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "NT2024"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3180e204-696b-4448-9f04-207a688225d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "FlyByTap_3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1cb5305d-fd91-49c3-9674-f9cb1e726e02")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d7c8a40-75c9-4377-b6e2-502ebdd72f06")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8e84d06-0013-4081-a9b2-e2509f51acc3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "DDR_PL_NetTie")
+	(sheetfile "ddr_pl_nettie.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(net_tie_pad_groups "1,2,3")
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.4 0.4)
+		(layers "B.Cu")
+		(uuid "d8435138-c485-4adc-895f-49103527496e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 0.4 0.4)
+		(drill 0.2)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "e38ccaa3-c8b3-469b-9df0-5c6eac91f819")
+	)
+	(pad "3" smd circle
+		(at 0 0)
+		(size 0.4 0.4)
+		(layers "B.Cu")
+		(uuid "767e7ccd-b817-46af-8c85-bbd7f6a890f1")
+	)
+	(embedded_fonts no)
+)

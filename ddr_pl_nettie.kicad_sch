@@ -1,0 +1,10076 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8e7e7f29-1614-4d06-b87f-de13b04d18de")
+	(paper "A2")
+	(lib_symbols
+		(symbol "NetTieDDR:FlyByTap_3"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "FlyByTap_3"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FlyByTap_3_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FlyByTap_3_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 5.08)
+					(name "DDR"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "S1 / INTERDEVICE"
+		(exclude_from_sim no)
+		(at 218.44 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0401a555-e0ba-482a-b372-b09152ef47ec")
+	)
+	(text "CKE"
+		(exclude_from_sim no)
+		(at 25.4 330.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1433ff81-118e-4c8c-90f6-94c606fa412a")
+	)
+	(text "RAS_B"
+		(exclude_from_sim no)
+		(at 25.4 292.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c57a3b8-91a7-4809-90b6-73daed31d4f5")
+	)
+	(text "SIGNAL"
+		(exclude_from_sim no)
+		(at 25.4 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20dda4a2-964b-4634-b85d-78d015364d98")
+	)
+	(text "CAS_B"
+		(exclude_from_sim no)
+		(at 25.4 279.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "313d4e49-e25e-4f49-b7b6-db21efa8ffb4")
+	)
+	(text "A14"
+		(exclude_from_sim no)
+		(at 25.4 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "499be803-e5a1-493f-aaef-8e93ddc48893")
+	)
+	(text "WE_B"
+		(exclude_from_sim no)
+		(at 25.4 304.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f62272f-79cc-4061-a0a7-db3e9d044ba3")
+	)
+	(text "BA2"
+		(exclude_from_sim no)
+		(at 25.4 266.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54acaebd-1a19-49c5-9602-3673546f37b5")
+	)
+	(text "A5"
+		(exclude_from_sim no)
+		(at 25.4 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5caae71a-5741-469c-af47-9369522dcae4")
+	)
+	(text "CS_B"
+		(exclude_from_sim no)
+		(at 25.4 317.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "61d7a1a5-6d2b-4186-ba53-1f1e20724355")
+	)
+	(text "A1"
+		(exclude_from_sim no)
+		(at 25.4 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71058ee3-cd81-4764-92c8-03c43a9c91fd")
+	)
+	(text "CLK_N"
+		(exclude_from_sim no)
+		(at 25.4 368.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7906a82e-6744-4219-b512-0d0fd5e71733")
+	)
+	(text "A6"
+		(exclude_from_sim no)
+		(at 25.4 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7bddd32d-4eea-4f24-a472-295c5a3f7d9b")
+	)
+	(text "A3"
+		(exclude_from_sim no)
+		(at 25.4 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f11d06a-8a6e-4709-9c27-0109e763995d")
+	)
+	(text "BA0"
+		(exclude_from_sim no)
+		(at 25.4 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81c039f5-fd6d-4345-9d9c-2c778dbef981")
+	)
+	(text "S0: controller -> first tap     S1: first tap -> second tap     TERM: termination tail"
+		(exclude_from_sim no)
+		(at 25.4 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82e7c098-c9a9-4835-9e6b-1f26ef8872a9")
+	)
+	(text "Tune S0 and S1 independently. Keep TAP0 / TAP1 and the locked Net-Tie copper fixed."
+		(exclude_from_sim no)
+		(at 25.4 393.7 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "83989f1e-8896-4e48-9a13-cd4cec2ab3c0")
+	)
+	(text "A9"
+		(exclude_from_sim no)
+		(at 25.4 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83c3f5da-4dae-4375-a2b7-295c07e32af8")
+	)
+	(text "A12"
+		(exclude_from_sim no)
+		(at 25.4 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85260869-f27a-4669-b91a-b2f79fec5df8")
+	)
+	(text "A7"
+		(exclude_from_sim no)
+		(at 25.4 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "859fcd85-8e31-43fc-8c21-94b18cdd6482")
+	)
+	(text "CLK_P"
+		(exclude_from_sim no)
+		(at 25.4 355.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b4be51a-b771-4c1a-9ae2-23abe1ce519d")
+	)
+	(text "A0"
+		(exclude_from_sim no)
+		(at 25.4 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ec65ef1-1ee7-4727-a9b5-af0101bf8236")
+	)
+	(text "A4"
+		(exclude_from_sim no)
+		(at 25.4 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2b28667-40f1-4fb3-9085-af4c51a73e51")
+	)
+	(text "A2"
+		(exclude_from_sim no)
+		(at 25.4 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a3095af5-207a-4b88-adec-45ab96d42259")
+	)
+	(text "A13"
+		(exclude_from_sim no)
+		(at 25.4 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a757ec5b-ea80-438c-ab47-ab1c7ab8882b")
+	)
+	(text "ODT"
+		(exclude_from_sim no)
+		(at 25.4 342.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aae63e9f-239c-4bea-84b5-24e58df4315c")
+	)
+	(text "FIRST TAP / U12"
+		(exclude_from_sim no)
+		(at 116.84 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b50d5509-ef6c-4c13-93d6-da283a263863")
+	)
+	(text "A8"
+		(exclude_from_sim no)
+		(at 25.4 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b77bfb43-3f7d-4628-971f-0381310b8772")
+	)
+	(text "A10"
+		(exclude_from_sim no)
+		(at 25.4 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc7e13b5-52c1-4cc0-8739-e4e1820eeadc")
+	)
+	(text "PL DDR / Net-Tie Fly-by segments"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2.286 2.286)
+			)
+			(justify left)
+		)
+		(uuid "c82be5eb-6eb9-477f-b06e-c2a06d47bb8b")
+	)
+	(text "BA1"
+		(exclude_from_sim no)
+		(at 25.4 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d89332cc-eea8-4dde-9b36-65932a28b5ba")
+	)
+	(text "SECOND TAP / U13"
+		(exclude_from_sim no)
+		(at 320.04 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd917882-d9f5-4c14-90f4-5a7fdbbe95d0")
+	)
+	(text "A11"
+		(exclude_from_sim no)
+		(at 25.4 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee9ab8bd-b054-4680-a8b0-bc59bfb88d04")
+	)
+	(junction
+		(at 228.6 342.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b581f31-46eb-4a31-b949-1fc703b7e085")
+	)
+	(junction
+		(at 228.6 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38d819ba-5379-4f48-af27-d6773779a75d")
+	)
+	(junction
+		(at 228.6 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4451ee81-92f2-4c37-b8ca-20ea738c6a2d")
+	)
+	(junction
+		(at 228.6 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44dec7a1-76b4-4bdd-9668-9ae2c673795f")
+	)
+	(junction
+		(at 228.6 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b5cfa40-056e-444f-8cb7-8452d9862c01")
+	)
+	(junction
+		(at 228.6 355.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ec45776-92e2-41fe-baea-e3ba28574b04")
+	)
+	(junction
+		(at 228.6 304.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "603224a9-6ba3-402b-b3ee-dd847df4ecec")
+	)
+	(junction
+		(at 228.6 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6363cf4c-3d2d-4b9b-9e82-2b1ae88a186d")
+	)
+	(junction
+		(at 228.6 368.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6672377f-c2b7-4073-b6ab-88478d78eed2")
+	)
+	(junction
+		(at 228.6 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "699ba69f-d41a-4f87-b41b-66e2e27b57a0")
+	)
+	(junction
+		(at 228.6 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74284d11-c390-471e-bc44-132aea435cf6")
+	)
+	(junction
+		(at 228.6 330.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ae5271d-3774-445a-a284-4440c521f000")
+	)
+	(junction
+		(at 228.6 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f7e6615-2dab-4da5-9615-7f0859f12a78")
+	)
+	(junction
+		(at 228.6 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97cc05d0-ba52-43cc-9b6e-1a5bd80ae51e")
+	)
+	(junction
+		(at 228.6 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "982c0fb2-0f85-4c2a-a22d-d6efc5c8fdce")
+	)
+	(junction
+		(at 228.6 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a969265b-0bae-44d2-be37-9345c8823999")
+	)
+	(junction
+		(at 228.6 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7f8cd80-6988-4592-aced-6a6e8a513da4")
+	)
+	(junction
+		(at 228.6 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb14dd0e-a85f-487e-9454-20ae9f59e053")
+	)
+	(junction
+		(at 228.6 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdc217ff-de6d-4706-8af5-88c4ea0c4770")
+	)
+	(junction
+		(at 228.6 317.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5069a33-9296-42bd-9455-6c010bc63929")
+	)
+	(junction
+		(at 228.6 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cce66633-04b9-4fed-866c-24c86a4bbd9e")
+	)
+	(junction
+		(at 228.6 279.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ceb1a947-d07c-4865-8998-683e961e2191")
+	)
+	(junction
+		(at 228.6 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9b478bc-a0aa-4f4f-a54a-1453bd6c732d")
+	)
+	(junction
+		(at 228.6 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df8e56fb-1e31-4a0b-bd1f-387d784bfd08")
+	)
+	(junction
+		(at 228.6 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9db1e32-3148-48ef-88ca-d13b5127cdde")
+	)
+	(junction
+		(at 228.6 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edbf10ac-d69a-4b20-a5aa-ccd21d9dffc1")
+	)
+	(wire
+		(pts
+			(xy 132.08 88.9) (xy 228.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "007a2347-b238-41d2-9ebf-912600fc6598")
+	)
+	(wire
+		(pts
+			(xy 335.28 203.2) (xy 347.98 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "021419bd-2c85-4aa6-8ee8-1ff7bca9d0da")
+	)
+	(wire
+		(pts
+			(xy 127 170.18) (xy 127 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "023dcc42-5a96-4048-a594-e4cb288d1db2")
+	)
+	(wire
+		(pts
+			(xy 127 147.32) (xy 139.7 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0315b826-dc25-43e1-8392-c7515620f085")
+	)
+	(wire
+		(pts
+			(xy 127 109.22) (xy 139.7 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "034b4ef0-1811-47c3-8ee7-68272134a5fc")
+	)
+	(wire
+		(pts
+			(xy 228.6 152.4) (xy 325.12 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03e099a6-2cc4-4df2-8d66-e58c89dfd1e3")
+	)
+	(wire
+		(pts
+			(xy 335.28 88.9) (xy 347.98 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04f67777-89c4-445f-953e-845bbf041e32")
+	)
+	(wire
+		(pts
+			(xy 330.2 271.78) (xy 330.2 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06bbd75d-9a55-4952-a3d8-0b003b94269e")
+	)
+	(wire
+		(pts
+			(xy 127 144.78) (xy 127 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "072ef0e7-a554-4829-b8c3-90bd55108beb")
+	)
+	(wire
+		(pts
+			(xy 330.2 248.92) (xy 342.9 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "089e5408-724f-4146-9833-ce2eb6ed3e4d")
+	)
+	(wire
+		(pts
+			(xy 127 106.68) (xy 127 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a6f1e3-1b85-464b-8e3d-a1032ea09224")
+	)
+	(wire
+		(pts
+			(xy 228.6 203.2) (xy 228.6 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0937a733-b56b-4a13-b000-60272033f21e")
+	)
+	(wire
+		(pts
+			(xy 228.6 50.8) (xy 325.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09bed08c-5591-4e0b-b905-a1e5703237f8")
+	)
+	(wire
+		(pts
+			(xy 330.2 144.78) (xy 330.2 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a60c6d7-ec00-4261-a3cd-b013e7fcd75d")
+	)
+	(wire
+		(pts
+			(xy 109.22 215.9) (xy 121.92 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad71483-300b-40e3-8284-d52f4cbd7b1d")
+	)
+	(wire
+		(pts
+			(xy 132.08 152.4) (xy 228.6 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b2d0a44-8b52-45a9-aab7-230604c33b84")
+	)
+	(wire
+		(pts
+			(xy 228.6 63.5) (xy 228.6 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c16bd89-53e4-4a10-b6b9-741265944a02")
+	)
+	(wire
+		(pts
+			(xy 132.08 228.6) (xy 228.6 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c1c1875-c5d6-4ee1-ad89-6a3a5ab486d3")
+	)
+	(wire
+		(pts
+			(xy 330.2 185.42) (xy 342.9 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d358332-c9b4-4335-80ce-a581c5601aec")
+	)
+	(wire
+		(pts
+			(xy 330.2 373.38) (xy 330.2 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0edb5c08-67a9-41cd-b919-b39cc2cfa286")
+	)
+	(wire
+		(pts
+			(xy 109.22 241.3) (xy 121.92 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f02c5be-977b-47f7-a188-4d9dd2a89e7e")
+	)
+	(wire
+		(pts
+			(xy 228.6 304.8) (xy 228.6 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f361e3a-2aee-4197-ad1c-101b57f25a12")
+	)
+	(wire
+		(pts
+			(xy 330.2 83.82) (xy 342.9 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f6db32a-1e12-441d-8df1-f17d0631adb9")
+	)
+	(wire
+		(pts
+			(xy 330.2 134.62) (xy 342.9 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1045eb29-c8c8-43c5-95f3-d36e4842f202")
+	)
+	(wire
+		(pts
+			(xy 330.2 157.48) (xy 330.2 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1159f82e-d1ad-4c67-b60e-084c6d2a881a")
+	)
+	(wire
+		(pts
+			(xy 330.2 274.32) (xy 342.9 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1228e236-98a3-4424-8f3f-fdcd1dedc57c")
+	)
+	(wire
+		(pts
+			(xy 228.6 279.4) (xy 228.6 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13787e56-84ac-42fb-90a4-b315fb8cb213")
+	)
+	(wire
+		(pts
+			(xy 330.2 350.52) (xy 342.9 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13aa13fe-4586-408d-82c0-27aa56b722c9")
+	)
+	(wire
+		(pts
+			(xy 228.6 355.6) (xy 228.6 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13fe9c5d-e0fc-429b-9c0c-527112e2ba7e")
+	)
+	(wire
+		(pts
+			(xy 127 160.02) (xy 139.7 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1460c97a-681b-40ea-b5f5-22ac74f2962b")
+	)
+	(wire
+		(pts
+			(xy 228.6 76.2) (xy 325.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18094604-1e5a-474c-a237-ad51b5c499ad")
+	)
+	(wire
+		(pts
+			(xy 228.6 203.2) (xy 325.12 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b4f85ff-837d-4e7c-a5e4-ed3ae087ece2")
+	)
+	(wire
+		(pts
+			(xy 127 271.78) (xy 127 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d63749b-759d-4b3b-ad3a-1765bb5ec7df")
+	)
+	(wire
+		(pts
+			(xy 109.22 254) (xy 121.92 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ee8be61-9f35-40d1-9025-0422f86c9843")
+	)
+	(wire
+		(pts
+			(xy 330.2 96.52) (xy 342.9 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f94ae66-e230-4370-9a3c-060a7157ac01")
+	)
+	(wire
+		(pts
+			(xy 330.2 93.98) (xy 330.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d0eafb-1d02-48bc-afae-ab0cfc27dca6")
+	)
+	(wire
+		(pts
+			(xy 228.6 241.3) (xy 228.6 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2213a326-b03c-495d-b875-a34cb7898682")
+	)
+	(wire
+		(pts
+			(xy 228.6 342.9) (xy 228.6 339.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "228485a3-20a1-4018-b2c6-5378c1752cad")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 228.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e4db22-9bcf-4afc-8c97-9ce42379f450")
+	)
+	(wire
+		(pts
+			(xy 330.2 147.32) (xy 342.9 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2466f461-4728-4f6d-b911-adfe4f91379e")
+	)
+	(wire
+		(pts
+			(xy 132.08 292.1) (xy 228.6 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2474eee1-23f5-4d93-8243-02ef2189dbea")
+	)
+	(wire
+		(pts
+			(xy 330.2 360.68) (xy 330.2 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25f4a142-5c6b-4bd1-87bd-9da45d40b63e")
+	)
+	(wire
+		(pts
+			(xy 335.28 342.9) (xy 347.98 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26d46370-c198-4f24-98d1-d51f448adc9f")
+	)
+	(wire
+		(pts
+			(xy 330.2 182.88) (xy 330.2 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28dc179d-1437-41e2-96c7-47db365d0dd3")
+	)
+	(wire
+		(pts
+			(xy 335.28 165.1) (xy 347.98 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "295a5e85-82a4-46ff-8731-7af43a35d7f6")
+	)
+	(wire
+		(pts
+			(xy 330.2 309.88) (xy 330.2 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2979ae7b-aa4a-4680-915d-34d0488e94f3")
+	)
+	(wire
+		(pts
+			(xy 330.2 198.12) (xy 342.9 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a7a037b-f0c3-4a88-90be-93a8121ea4c8")
+	)
+	(wire
+		(pts
+			(xy 127 312.42) (xy 139.7 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b3370a7-0fcc-49e7-9795-8fbdd4bd958b")
+	)
+	(wire
+		(pts
+			(xy 127 210.82) (xy 139.7 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d53f98b-4f00-44d8-b79b-fefdd7dcc604")
+	)
+	(wire
+		(pts
+			(xy 132.08 177.8) (xy 228.6 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e4760af-ae1a-4940-95c2-18f4d1ba154e")
+	)
+	(wire
+		(pts
+			(xy 330.2 375.92) (xy 342.9 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "317b38c2-e213-4041-b771-e794073c5c13")
+	)
+	(wire
+		(pts
+			(xy 330.2 363.22) (xy 342.9 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "321448ba-3554-4f23-9af2-53f469b706be")
+	)
+	(wire
+		(pts
+			(xy 228.6 355.6) (xy 325.12 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "327e901f-93b3-4f4d-9cbb-cfe86c056d41")
+	)
+	(wire
+		(pts
+			(xy 228.6 292.1) (xy 228.6 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "332228e7-5ba5-47c5-9f8e-df4d7e1b3040")
+	)
+	(wire
+		(pts
+			(xy 132.08 355.6) (xy 228.6 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34f266c0-3be3-40ee-9049-f290a04a8b90")
+	)
+	(wire
+		(pts
+			(xy 127 236.22) (xy 139.7 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "367ecbdb-2762-44d6-98f6-2b1891877cf8")
+	)
+	(wire
+		(pts
+			(xy 127 55.88) (xy 127 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3732da6a-efeb-42ff-b07b-406c1bc3bf13")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3763e6d7-c268-4856-901e-5bd110912333")
+	)
+	(wire
+		(pts
+			(xy 127 233.68) (xy 127 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39d39b7d-cde3-4042-a87e-6519e9bb32ec")
+	)
+	(wire
+		(pts
+			(xy 127 335.28) (xy 127 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a890e0a-c22c-400d-bf3b-f288312dac0d")
+	)
+	(wire
+		(pts
+			(xy 335.28 254) (xy 347.98 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3acb7f13-5738-480b-bd76-6ac8ba1526c5")
+	)
+	(wire
+		(pts
+			(xy 330.2 347.98) (xy 330.2 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4f68b0-ea39-43eb-ac08-490272b66556")
+	)
+	(wire
+		(pts
+			(xy 335.28 76.2) (xy 347.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bfd57e7-fd0c-4f16-ae66-03d4a8f83687")
+	)
+	(wire
+		(pts
+			(xy 228.6 254) (xy 325.12 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e069671-dd6f-4f56-a287-b4dcd802926c")
+	)
+	(wire
+		(pts
+			(xy 132.08 165.1) (xy 228.6 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eea7474-cf57-4b0f-a7ef-f76333f36877")
+	)
+	(wire
+		(pts
+			(xy 335.28 368.3) (xy 347.98 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f2aed2b-50d5-4ec9-84ea-cc8666304968")
+	)
+	(wire
+		(pts
+			(xy 330.2 172.72) (xy 342.9 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40988388-4684-48be-9b4a-c175c115a620")
+	)
+	(wire
+		(pts
+			(xy 228.6 292.1) (xy 325.12 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40e627ad-d4d6-40e5-9cd6-c2666f9d031c")
+	)
+	(wire
+		(pts
+			(xy 132.08 266.7) (xy 228.6 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "411bb916-1508-4cee-bf2f-685928832670")
+	)
+	(wire
+		(pts
+			(xy 330.2 284.48) (xy 330.2 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41669794-9563-454d-a359-17f3b48711ff")
+	)
+	(wire
+		(pts
+			(xy 335.28 63.5) (xy 347.98 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "457c9fdb-60ec-4722-aa4b-8a1b8e252189")
+	)
+	(wire
+		(pts
+			(xy 132.08 190.5) (xy 228.6 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c34dfc-3f03-42d1-9f0b-45cc587726c6")
+	)
+	(wire
+		(pts
+			(xy 330.2 68.58) (xy 330.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47d1d865-f15e-4249-98fb-462f85e5905a")
+	)
+	(wire
+		(pts
+			(xy 132.08 63.5) (xy 228.6 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48afed04-e9a6-4489-a656-16348e3ee5ba")
+	)
+	(wire
+		(pts
+			(xy 330.2 55.88) (xy 330.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a4df777-23bc-4b26-9724-3cc35c71b1ec")
+	)
+	(wire
+		(pts
+			(xy 127 375.92) (xy 139.7 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ad499aa-8049-4228-b06e-4a39009adee7")
+	)
+	(wire
+		(pts
+			(xy 109.22 317.5) (xy 121.92 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b074cea-5f7f-48e7-a7c3-f54ad4adb600")
+	)
+	(wire
+		(pts
+			(xy 335.28 355.6) (xy 347.98 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c7b5728-9860-4951-bff9-545dfe43cfd8")
+	)
+	(wire
+		(pts
+			(xy 330.2 335.28) (xy 330.2 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d468c11-6285-4b1a-8568-c40915f6e1df")
+	)
+	(wire
+		(pts
+			(xy 228.6 330.2) (xy 228.6 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f72f0de-2e41-40c9-9c89-fc80a592026f")
+	)
+	(wire
+		(pts
+			(xy 335.28 228.6) (xy 347.98 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fd64aa0-5bf6-4edc-a650-1ac11bff33cf")
+	)
+	(wire
+		(pts
+			(xy 228.6 190.5) (xy 325.12 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5012887b-861d-43bb-9ccb-e80dde28a2f0")
+	)
+	(wire
+		(pts
+			(xy 132.08 114.3) (xy 228.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5164037e-fae5-432c-8144-9e84f1eb2a9b")
+	)
+	(wire
+		(pts
+			(xy 127 325.12) (xy 139.7 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "533c2501-c12c-4d57-85b1-ce5fd0fa05e7")
+	)
+	(wire
+		(pts
+			(xy 127 373.38) (xy 127 375.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a77417-8baa-4479-aa56-5513827d4322")
+	)
+	(wire
+		(pts
+			(xy 228.6 165.1) (xy 325.12 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55eb2d13-ec71-43f5-be84-58412eb328a2")
+	)
+	(wire
+		(pts
+			(xy 127 223.52) (xy 139.7 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "565809d1-495c-48dc-8da9-332133219fb0")
+	)
+	(wire
+		(pts
+			(xy 330.2 322.58) (xy 330.2 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5920fd7c-c641-420f-8508-1ae5ea8c0bbf")
+	)
+	(wire
+		(pts
+			(xy 127 185.42) (xy 139.7 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59e465cc-68d0-4b61-b34e-9ae0e2eb7243")
+	)
+	(wire
+		(pts
+			(xy 127 287.02) (xy 139.7 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a74cc68-4908-418b-bd23-dcd366ccc33d")
+	)
+	(wire
+		(pts
+			(xy 330.2 58.42) (xy 342.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b08a9e1-553d-44dc-838c-adc6e49c8a12")
+	)
+	(wire
+		(pts
+			(xy 127 297.18) (xy 127 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7d33ad-b8e0-4f30-8274-8de3c972d705")
+	)
+	(wire
+		(pts
+			(xy 330.2 325.12) (xy 342.9 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df1ddf5-f236-4dc3-9972-56ed19fedb47")
+	)
+	(wire
+		(pts
+			(xy 330.2 109.22) (xy 342.9 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f678008-faa6-4b7c-a407-b19dee62f165")
+	)
+	(wire
+		(pts
+			(xy 330.2 208.28) (xy 330.2 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61b1563e-7c0c-4562-9cb6-87d9cc9d4097")
+	)
+	(wire
+		(pts
+			(xy 109.22 190.5) (xy 121.92 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "630ab82c-a650-4406-a65c-0518db64ad03")
+	)
+	(wire
+		(pts
+			(xy 330.2 132.08) (xy 330.2 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641e51ef-ab33-45db-a5be-04ad97330112")
+	)
+	(wire
+		(pts
+			(xy 330.2 121.92) (xy 342.9 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644cb5aa-61ea-4e4b-bedf-e19fa2e16f22")
+	)
+	(wire
+		(pts
+			(xy 228.6 127) (xy 325.12 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656584b0-ca5c-4f4a-b857-fc1115875557")
+	)
+	(wire
+		(pts
+			(xy 127 309.88) (xy 127 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65a624d3-8982-4335-a564-dfe13d42bb00")
+	)
+	(wire
+		(pts
+			(xy 228.6 279.4) (xy 325.12 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65ffb430-edbe-4b9b-8d47-9caf4cd34673")
+	)
+	(wire
+		(pts
+			(xy 228.6 368.3) (xy 228.6 364.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66379df1-1e4b-47ce-9e8c-5c1bb2513c87")
+	)
+	(wire
+		(pts
+			(xy 127 198.12) (xy 139.7 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66dbe8b1-21bd-41d8-88d7-1d467e41439b")
+	)
+	(wire
+		(pts
+			(xy 335.28 190.5) (xy 347.98 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67b52780-2d42-4001-a2c1-9f83cb687210")
+	)
+	(wire
+		(pts
+			(xy 127 81.28) (xy 127 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68dd790e-ec90-4af7-aee0-3048c926d25f")
+	)
+	(wire
+		(pts
+			(xy 132.08 342.9) (xy 228.6 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69d62691-0eea-4819-987d-58d466e2b6cc")
+	)
+	(wire
+		(pts
+			(xy 330.2 71.12) (xy 342.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa86ad9-d6d9-48d6-9df0-1a2535674150")
+	)
+	(wire
+		(pts
+			(xy 330.2 261.62) (xy 342.9 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b97f64f-74f3-4bd6-a504-d11cd12e98d6")
+	)
+	(wire
+		(pts
+			(xy 132.08 368.3) (xy 228.6 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd723de-4d5f-492f-a8dd-31da0e95999d")
+	)
+	(wire
+		(pts
+			(xy 330.2 81.28) (xy 330.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e7fbae0-9384-42f4-9233-8fad3d14f472")
+	)
+	(wire
+		(pts
+			(xy 109.22 127) (xy 121.92 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7008dc35-8aa3-4f50-8a11-2b4fb0077ab6")
+	)
+	(wire
+		(pts
+			(xy 132.08 317.5) (xy 228.6 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71652008-7db7-4ce9-b138-38c592e04bad")
+	)
+	(wire
+		(pts
+			(xy 228.6 177.8) (xy 228.6 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724dbbd7-d4ed-4220-b032-bc695af6df67")
+	)
+	(wire
+		(pts
+			(xy 132.08 241.3) (xy 228.6 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76651fe5-61c6-4c2a-8d01-2d6951528d02")
+	)
+	(wire
+		(pts
+			(xy 335.28 152.4) (xy 347.98 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7674c99c-ce2f-4123-9af9-6fd7977393da")
+	)
+	(wire
+		(pts
+			(xy 109.22 342.9) (xy 121.92 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7796cc84-3178-4b82-b7d0-9acd60cd6339")
+	)
+	(wire
+		(pts
+			(xy 127 261.62) (xy 139.7 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79d5c632-c97b-4955-9fe9-b75955b6bab6")
+	)
+	(wire
+		(pts
+			(xy 109.22 228.6) (xy 121.92 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a99a5e6-f40f-46ba-9cc4-cc1855f388c2")
+	)
+	(wire
+		(pts
+			(xy 109.22 76.2) (xy 121.92 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af91c48-959e-4afb-a526-b403d3e3a9ed")
+	)
+	(wire
+		(pts
+			(xy 330.2 236.22) (xy 342.9 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c4eebe4-de44-4219-a946-f57ee45baec2")
+	)
+	(wire
+		(pts
+			(xy 228.6 266.7) (xy 228.6 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c7fc415-2232-4a3f-96fc-8bfbe01c5527")
+	)
+	(wire
+		(pts
+			(xy 228.6 114.3) (xy 325.12 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8badff-36cd-46d7-b6f8-6e03abe2feaf")
+	)
+	(wire
+		(pts
+			(xy 335.28 330.2) (xy 347.98 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8e59a1-8056-492a-864c-c1d93642b9d5")
+	)
+	(wire
+		(pts
+			(xy 127 96.52) (xy 139.7 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8099f3d2-c014-44ba-a45a-3f4af345a6d5")
+	)
+	(wire
+		(pts
+			(xy 228.6 368.3) (xy 325.12 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80db9e16-09b5-4583-b7f2-83cf714a4382")
+	)
+	(wire
+		(pts
+			(xy 228.6 127) (xy 228.6 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84340009-8414-459c-b768-52325c18fa95")
+	)
+	(wire
+		(pts
+			(xy 330.2 287.02) (xy 342.9 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8497b767-f272-4bdb-99b2-bfbae29832ce")
+	)
+	(wire
+		(pts
+			(xy 228.6 50.8) (xy 228.6 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8695d160-1541-480a-8b29-373c0c5b913b")
+	)
+	(wire
+		(pts
+			(xy 228.6 88.9) (xy 228.6 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87b44eee-e51e-4c41-afc5-bed6a082bceb")
+	)
+	(wire
+		(pts
+			(xy 335.28 317.5) (xy 347.98 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ece89d-0e09-46d6-9574-16cfd6bc3496")
+	)
+	(wire
+		(pts
+			(xy 127 83.82) (xy 139.7 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8859e447-b608-4637-9b75-faacc02c261f")
+	)
+	(wire
+		(pts
+			(xy 109.22 368.3) (xy 121.92 368.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c089deb-40ff-4845-b48c-3182496fd7c9")
+	)
+	(wire
+		(pts
+			(xy 330.2 233.68) (xy 330.2 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c13cf13-7ac5-470b-8731-da33ab9eae37")
+	)
+	(wire
+		(pts
+			(xy 132.08 215.9) (xy 228.6 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c553495-e7ed-45a0-98ba-ecf4c681a881")
+	)
+	(wire
+		(pts
+			(xy 127 360.68) (xy 127 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c9bdf03-e6d6-4a10-bce9-5cbdd4fbc979")
+	)
+	(wire
+		(pts
+			(xy 132.08 330.2) (xy 228.6 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d02a5ef-b76a-445b-89ab-1576ac0ce909")
+	)
+	(wire
+		(pts
+			(xy 127 119.38) (xy 127 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d86d883-3747-45ac-ba0f-9917f04f587d")
+	)
+	(wire
+		(pts
+			(xy 132.08 279.4) (xy 228.6 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dcd332e-6cd9-4608-9c1e-d2055cc2355d")
+	)
+	(wire
+		(pts
+			(xy 228.6 241.3) (xy 325.12 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff4aabd-2e40-4732-b629-c08e70c18058")
+	)
+	(wire
+		(pts
+			(xy 330.2 337.82) (xy 342.9 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91078dec-eb9e-4cce-89a4-7c8868b87209")
+	)
+	(wire
+		(pts
+			(xy 228.6 165.1) (xy 228.6 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ce802f-31d9-4444-96e0-1729f9be9f1a")
+	)
+	(wire
+		(pts
+			(xy 127 93.98) (xy 127 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94a19d3c-e1c0-47b6-b093-4dd1e34ecacc")
+	)
+	(wire
+		(pts
+			(xy 132.08 50.8) (xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "974e3a80-43b3-4638-9a2c-76df5c878651")
+	)
+	(wire
+		(pts
+			(xy 109.22 139.7) (xy 121.92 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c225e3-c6f2-4927-9377-41d9853dce6b")
+	)
+	(wire
+		(pts
+			(xy 109.22 330.2) (xy 121.92 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b1a7f8-c5ca-44e9-a863-4301e3d85c45")
+	)
+	(wire
+		(pts
+			(xy 335.28 241.3) (xy 347.98 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c26b988-565f-44ea-8360-4f3b45764011")
+	)
+	(wire
+		(pts
+			(xy 228.6 190.5) (xy 228.6 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e3fcc85-9f89-4eb4-ab97-db0749c79b74")
+	)
+	(wire
+		(pts
+			(xy 228.6 101.6) (xy 325.12 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9efc315a-c3be-45ba-86a5-c58da0420ccd")
+	)
+	(wire
+		(pts
+			(xy 109.22 165.1) (xy 121.92 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f16673c-01d3-4e77-af42-360815d8fd27")
+	)
+	(wire
+		(pts
+			(xy 330.2 119.38) (xy 330.2 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fa386cb-aba5-4b92-8b5b-5ab5dc4f154b")
+	)
+	(wire
+		(pts
+			(xy 127 121.92) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb2ffd6-abc5-478a-b3f5-55853065d2af")
+	)
+	(wire
+		(pts
+			(xy 330.2 259.08) (xy 330.2 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a020371c-a815-4db9-a7c9-2bd791351008")
+	)
+	(wire
+		(pts
+			(xy 127 363.22) (xy 139.7 363.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a171b8e6-2463-45c8-bf39-1ab63ef380aa")
+	)
+	(wire
+		(pts
+			(xy 335.28 114.3) (xy 347.98 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33239d9-ae54-4c4e-bd86-ced729895fa0")
+	)
+	(wire
+		(pts
+			(xy 330.2 210.82) (xy 342.9 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a36dc19e-2beb-41a8-aab4-d4b7dc8bf0c4")
+	)
+	(wire
+		(pts
+			(xy 335.28 127) (xy 347.98 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3dd8923-bf75-4d31-a7b3-cd4a4ea5bb76")
+	)
+	(wire
+		(pts
+			(xy 109.22 266.7) (xy 121.92 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48b9f69-ec5e-4931-aacc-46dbe47a39f7")
+	)
+	(wire
+		(pts
+			(xy 127 248.92) (xy 139.7 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ba5578-24d6-4240-93da-6c03e5d30499")
+	)
+	(wire
+		(pts
+			(xy 330.2 299.72) (xy 342.9 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7188e3e-da4c-4b81-b574-6ffdaaca4318")
+	)
+	(wire
+		(pts
+			(xy 132.08 254) (xy 228.6 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a835df4d-3226-42c8-a043-a24683adf23b")
+	)
+	(wire
+		(pts
+			(xy 109.22 152.4) (xy 121.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a960d267-51a9-48a6-bdb7-94ebe1edd042")
+	)
+	(wire
+		(pts
+			(xy 132.08 76.2) (xy 228.6 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acce98a6-0ee4-4fc4-85d0-890b0bfe7bbd")
+	)
+	(wire
+		(pts
+			(xy 127 157.48) (xy 127 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b078ea52-55e6-48f4-b89a-6dacc6d413f9")
+	)
+	(wire
+		(pts
+			(xy 335.28 50.8) (xy 347.98 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2308558-a8a3-4848-918a-87f789a54997")
+	)
+	(wire
+		(pts
+			(xy 228.6 330.2) (xy 325.12 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3445e56-9b25-4357-8c46-bdcb30297bf4")
+	)
+	(wire
+		(pts
+			(xy 109.22 101.6) (xy 121.92 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b34ea4fe-ebb8-4764-aa50-86ad9505ea1a")
+	)
+	(wire
+		(pts
+			(xy 335.28 215.9) (xy 347.98 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38a9488-f907-40b3-afec-a27a05877a17")
+	)
+	(wire
+		(pts
+			(xy 228.6 88.9) (xy 325.12 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9305572-08d6-46a3-b336-263d6c6c3901")
+	)
+	(wire
+		(pts
+			(xy 330.2 195.58) (xy 330.2 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb5b2797-d6c8-45c6-9092-e58b5e34208b")
+	)
+	(wire
+		(pts
+			(xy 228.6 215.9) (xy 325.12 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc704291-7840-4801-afcf-2612192583b0")
+	)
+	(wire
+		(pts
+			(xy 132.08 304.8) (xy 228.6 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be0774e1-1f0d-449f-91d8-8cec519c50f5")
+	)
+	(wire
+		(pts
+			(xy 127 337.82) (xy 139.7 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be665328-0a43-4d3d-aa7a-c2cc3d2aa0a5")
+	)
+	(wire
+		(pts
+			(xy 228.6 228.6) (xy 325.12 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf65e106-9fe4-4443-812d-810112c098e0")
+	)
+	(wire
+		(pts
+			(xy 127 68.58) (xy 127 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0035b17-19bf-47b6-9ffe-b226731a458a")
+	)
+	(wire
+		(pts
+			(xy 127 134.62) (xy 139.7 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0199f53-0369-4770-8fd0-b4e6f13adb5f")
+	)
+	(wire
+		(pts
+			(xy 228.6 304.8) (xy 325.12 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c108700f-37c7-40ac-84fe-2ac7ab03705b")
+	)
+	(wire
+		(pts
+			(xy 228.6 139.7) (xy 228.6 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f128fd-f614-4656-b28f-a151cb25206a")
+	)
+	(wire
+		(pts
+			(xy 109.22 177.8) (xy 121.92 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46768d3-03e8-418e-80d3-403de0e8471f")
+	)
+	(wire
+		(pts
+			(xy 127 182.88) (xy 127 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49222a1-edc0-4392-949c-7a600a09a767")
+	)
+	(wire
+		(pts
+			(xy 127 195.58) (xy 127 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6173923-4b94-4bfc-8111-b52778638954")
+	)
+	(wire
+		(pts
+			(xy 330.2 246.38) (xy 330.2 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6a2dacd-19ed-4130-bf41-d1413019d4e3")
+	)
+	(wire
+		(pts
+			(xy 132.08 139.7) (xy 228.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7705453-a228-4aa4-9124-14c32180de9b")
+	)
+	(wire
+		(pts
+			(xy 109.22 292.1) (xy 121.92 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7a1e8da-f21b-49da-a92f-796d3d29fa6e")
+	)
+	(wire
+		(pts
+			(xy 335.28 292.1) (xy 347.98 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8a4e6c3-69cd-48b8-94de-a1e9177427ec")
+	)
+	(wire
+		(pts
+			(xy 228.6 63.5) (xy 325.12 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8e89a9b-82b6-412b-b907-b4e6f928b92d")
+	)
+	(wire
+		(pts
+			(xy 109.22 114.3) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c920dd75-dea1-493b-8649-17263af0e819")
+	)
+	(wire
+		(pts
+			(xy 109.22 355.6) (xy 121.92 355.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca238409-9dbc-4009-be08-63ccdff6f8e1")
+	)
+	(wire
+		(pts
+			(xy 335.28 279.4) (xy 347.98 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cae97934-ee34-4cdb-b03e-8f45a19bc432")
+	)
+	(wire
+		(pts
+			(xy 127 246.38) (xy 127 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb584501-4522-4588-8f53-70710a9805e2")
+	)
+	(wire
+		(pts
+			(xy 127 132.08) (xy 127 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc0b050e-e49b-4c24-89d1-15495df3f2e3")
+	)
+	(wire
+		(pts
+			(xy 330.2 220.98) (xy 330.2 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc1eab3f-5ac2-4100-835a-563a61cf9162")
+	)
+	(wire
+		(pts
+			(xy 335.28 177.8) (xy 347.98 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc451d96-b2cf-4151-8cf5-7634f8f8a1aa")
+	)
+	(wire
+		(pts
+			(xy 127 71.12) (xy 139.7 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cca94905-206d-45f5-ac5a-975ade084d13")
+	)
+	(wire
+		(pts
+			(xy 127 172.72) (xy 139.7 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd819580-0179-4d64-89d1-975f15ebc197")
+	)
+	(wire
+		(pts
+			(xy 228.6 317.5) (xy 325.12 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d079e060-ae7b-4e9b-aa1c-85d800fae3d7")
+	)
+	(wire
+		(pts
+			(xy 228.6 254) (xy 228.6 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1441569-346d-46ae-868c-9ad4a5c0fe24")
+	)
+	(wire
+		(pts
+			(xy 127 259.08) (xy 127 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20ac6f3-f435-4d2f-b5ac-8becd29f3c63")
+	)
+	(wire
+		(pts
+			(xy 330.2 160.02) (xy 342.9 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d498bf58-aedb-4897-8bcd-71b873a7a287")
+	)
+	(wire
+		(pts
+			(xy 127 299.72) (xy 139.7 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ac49e8-2dbe-4a9b-aa3e-9128b713457a")
+	)
+	(wire
+		(pts
+			(xy 228.6 215.9) (xy 228.6 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c3f89a-5326-4143-8f24-a903d6da076e")
+	)
+	(wire
+		(pts
+			(xy 109.22 304.8) (xy 121.92 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d690ea01-aaf8-4da6-9bc3-a2eb57bc4a90")
+	)
+	(wire
+		(pts
+			(xy 127 347.98) (xy 127 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6cfdff5-bfcf-4503-9f6f-be3c8fd51f85")
+	)
+	(wire
+		(pts
+			(xy 127 58.42) (xy 139.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d780bbd9-aa64-4aab-bb1d-25a66167372f")
+	)
+	(wire
+		(pts
+			(xy 127 284.48) (xy 127 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d937b08d-2995-4014-b069-5070b7443d6b")
+	)
+	(wire
+		(pts
+			(xy 132.08 127) (xy 228.6 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db23509a-b97a-45fe-a73c-1ef34730dd4e")
+	)
+	(wire
+		(pts
+			(xy 330.2 223.52) (xy 342.9 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db4682fe-cc72-4d39-84af-7768a20a896b")
+	)
+	(wire
+		(pts
+			(xy 228.6 342.9) (xy 325.12 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc42b033-13a2-4b70-9bb4-3e16bc225fcd")
+	)
+	(wire
+		(pts
+			(xy 127 274.32) (xy 139.7 274.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df75ca87-ea67-47ac-a60d-b1e27f18a005")
+	)
+	(wire
+		(pts
+			(xy 228.6 101.6) (xy 228.6 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfba8ffa-a362-42dd-8859-15b029521bb4")
+	)
+	(wire
+		(pts
+			(xy 228.6 177.8) (xy 325.12 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c067f5-a80d-4684-8a01-ae0c684b8d11")
+	)
+	(wire
+		(pts
+			(xy 109.22 279.4) (xy 121.92 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c5fe05-be20-471f-936d-5967b800999d")
+	)
+	(wire
+		(pts
+			(xy 330.2 170.18) (xy 330.2 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e13f5f01-e8ea-4e8b-bb4f-4882eb86eeac")
+	)
+	(wire
+		(pts
+			(xy 127 220.98) (xy 127 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e17054c2-13a5-42bc-973c-39c22a324f17")
+	)
+	(wire
+		(pts
+			(xy 330.2 312.42) (xy 342.9 312.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26497f4-6cf0-4cbc-9cb5-5ae7d5d34361")
+	)
+	(wire
+		(pts
+			(xy 127 350.52) (xy 139.7 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e38afbf5-be7b-4865-84ce-e6e2a41e0637")
+	)
+	(wire
+		(pts
+			(xy 228.6 139.7) (xy 325.12 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e48f65e9-b5ea-4016-955b-24926382d0c5")
+	)
+	(wire
+		(pts
+			(xy 127 322.58) (xy 127 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9c5a4bf-1f8c-4cd6-9009-c2719005323e")
+	)
+	(wire
+		(pts
+			(xy 228.6 317.5) (xy 228.6 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea827bbc-7c59-4499-9e69-c6b4c5b7c93a")
+	)
+	(wire
+		(pts
+			(xy 335.28 266.7) (xy 347.98 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb062d9d-4cf8-4676-b690-e540067aa866")
+	)
+	(wire
+		(pts
+			(xy 228.6 266.7) (xy 325.12 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb0a8444-a1d8-4521-a2b0-fc60bf937903")
+	)
+	(wire
+		(pts
+			(xy 335.28 139.7) (xy 347.98 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecb87755-ef91-4f70-a4e2-4e6c49fd1ea6")
+	)
+	(wire
+		(pts
+			(xy 330.2 297.18) (xy 330.2 299.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecccc001-b194-4357-9b15-ccfb8341d2fb")
+	)
+	(wire
+		(pts
+			(xy 109.22 203.2) (xy 121.92 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed8c44d1-cc56-4e17-9ad6-0fc8cb9b6068")
+	)
+	(wire
+		(pts
+			(xy 228.6 76.2) (xy 228.6 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed3e878-0347-4225-a138-e5f8b4f1887a")
+	)
+	(wire
+		(pts
+			(xy 109.22 63.5) (xy 121.92 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef67dabf-62d7-49cf-b5b9-3d2887b95551")
+	)
+	(wire
+		(pts
+			(xy 335.28 304.8) (xy 347.98 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20ca978-7ab3-4780-9de0-f5fa31dade84")
+	)
+	(wire
+		(pts
+			(xy 330.2 106.68) (xy 330.2 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f261069d-6f97-49e1-9fee-c58daa00910d")
+	)
+	(wire
+		(pts
+			(xy 228.6 114.3) (xy 228.6 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3792952-2a04-4394-bfcf-a19ca64a329d")
+	)
+	(wire
+		(pts
+			(xy 228.6 152.4) (xy 228.6 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b783db-c6ae-4d29-84ce-f39a68b057ee")
+	)
+	(wire
+		(pts
+			(xy 127 208.28) (xy 127 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f53a8ec3-8493-4cde-b3a8-e57db1f24de9")
+	)
+	(wire
+		(pts
+			(xy 109.22 50.8) (xy 121.92 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f557e3c4-38d6-4c24-9d32-af02c2bc064a")
+	)
+	(wire
+		(pts
+			(xy 132.08 203.2) (xy 228.6 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f68dd665-6e62-43f9-b463-dbd3d8558706")
+	)
+	(wire
+		(pts
+			(xy 228.6 228.6) (xy 228.6 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc0d1a86-f8f9-4ebe-8d2f-5f3f3fc5a993")
+	)
+	(wire
+		(pts
+			(xy 335.28 101.6) (xy 347.98 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe917c06-a936-4e8f-8b39-5c770fe21c30")
+	)
+	(global_label "PL_DDR_CLK_TAP0_N"
+		(shape passive)
+		(at 139.7 375.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "00342d58-6762-4bf1-9025-e544632af6ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_TERM_P"
+		(shape passive)
+		(at 347.98 355.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "053a69ad-a28c-4a02-a681-2d07bac3d73b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A1_S0"
+		(shape passive)
+		(at 109.22 63.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "065d39d3-79ff-4544-8b8c-f804e0f5bf5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A2_S1"
+		(shape passive)
+		(at 228.6 72.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "087b525c-4559-4a31-afd1-a0adedcb87ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A13_S0"
+		(shape passive)
+		(at 109.22 215.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "09ed276d-ada4-46f8-87f4-bc94a2fbcd65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CKE_TAP1"
+		(shape passive)
+		(at 342.9 337.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0b47d549-157c-480e-b219-c972eb7534fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A13_TAP0"
+		(shape passive)
+		(at 139.7 223.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0d73ff77-f6f5-4b5e-9021-6d217088f1c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_S1_P"
+		(shape passive)
+		(at 228.6 351.79 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0d86a33e-21c4-45ef-93b8-8bb6d496b41c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A14_TAP1"
+		(shape passive)
+		(at 342.9 236.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0d8c0c1c-cd4f-4e6a-b4b4-44f40e36f6b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A2_TAP0"
+		(shape passive)
+		(at 139.7 83.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "124c21a1-63dd-4231-bf7a-ecb28f5fe86d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CS_B_TAP1"
+		(shape passive)
+		(at 342.9 325.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "16309896-ce10-43d1-a8ce-1782eb93515a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CKE_S0"
+		(shape passive)
+		(at 109.22 330.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "16d88192-b879-4de5-982e-3bb418a9877a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A3_S1"
+		(shape passive)
+		(at 228.6 85.09 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "187498a5-078d-42d0-b614-d85228127093")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A14_S0"
+		(shape passive)
+		(at 109.22 228.6 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "18d4a898-4251-4dfe-8a9c-11ea346a2175")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_RAS_B_TAP1"
+		(shape passive)
+		(at 342.9 299.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "18dbf640-ba97-4d53-bec2-d82b6c5b777a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_S1_N"
+		(shape passive)
+		(at 228.6 364.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1ace1386-3bcd-43fa-bdcb-d03f160735e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A3_TAP0"
+		(shape passive)
+		(at 139.7 96.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1ca6fe78-1aff-44c8-9f5d-6ce98713e7d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA1_TAP1"
+		(shape passive)
+		(at 342.9 261.62 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1d062217-244d-4dc5-a7bb-b7cf16957f92")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA1_TERM"
+		(shape passive)
+		(at 347.98 254 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1ec0b7bd-73a7-441c-bb6d-374efbd53de8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A3_S0"
+		(shape passive)
+		(at 109.22 88.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "20f95e1d-efe5-4f7a-8497-d6d70f5a4c93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A10_S1"
+		(shape passive)
+		(at 228.6 173.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "210fba97-6393-437a-be7c-040578f4591c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A12_S0"
+		(shape passive)
+		(at 109.22 203.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "21fae589-04a6-4fc8-aef2-31b68ee99057")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_RAS_B_TAP0"
+		(shape passive)
+		(at 139.7 299.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "22969d28-5b6b-4065-b87e-fde23713ae7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A10_TAP1"
+		(shape passive)
+		(at 342.9 185.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "25bc44b9-0c62-4c25-a1d8-6986adef9266")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A6_TAP1"
+		(shape passive)
+		(at 342.9 134.62 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "25ea75e8-88d1-457d-b5cf-46e2a1f35d48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA0_S1"
+		(shape passive)
+		(at 228.6 237.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "26b34101-11b5-4e30-aedf-bf5945380e9a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A7_TAP0"
+		(shape passive)
+		(at 139.7 147.32 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "26daad17-f40d-4c3b-bc56-52ea081dd11a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_RAS_B_S0"
+		(shape passive)
+		(at 109.22 292.1 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "27814f38-a6b9-4760-b2a1-325c7b03b09e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A8_S0"
+		(shape passive)
+		(at 109.22 152.4 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "282b72e8-fcb4-4e34-9687-8793515affc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A11_S1"
+		(shape passive)
+		(at 228.6 186.69 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2b87b549-b922-495f-8238-c94884e956cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A7_S0"
+		(shape passive)
+		(at 109.22 139.7 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "2bf5895c-5d5f-4853-9dd4-ecfbd9361515")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A4_TAP0"
+		(shape passive)
+		(at 139.7 109.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2f42f863-979a-4e3d-80e9-571702adab6d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA0_S0"
+		(shape passive)
+		(at 109.22 241.3 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "321a3e8f-5216-4aba-b261-524043e05291")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A9_S0"
+		(shape passive)
+		(at 109.22 165.1 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "340210d6-a7c7-49c9-8a4e-e9f43689729e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A14_S1"
+		(shape passive)
+		(at 228.6 224.79 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3889bfa4-b504-424a-98d5-c9682e3eeef7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_WE_B_S1"
+		(shape passive)
+		(at 228.6 300.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3b6c7239-3910-45eb-96dd-933358d777a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_WE_B_TERM"
+		(shape passive)
+		(at 347.98 304.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3e605e97-d6ed-4231-a7ec-3735e0e56c67")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A0_S1"
+		(shape passive)
+		(at 228.6 46.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4443c242-f982-4bdd-85f2-6d7d3328854c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CAS_B_TAP0"
+		(shape passive)
+		(at 139.7 287.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "497696a3-4458-4d69-84b8-07568dc05369")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CKE_TAP0"
+		(shape passive)
+		(at 139.7 337.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4b51124a-aad9-4af0-883b-e174054e18d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 337.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A0_TAP1"
+		(shape passive)
+		(at 342.9 58.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4f4f1339-f4e4-4b02-a279-649bfe1380b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CS_B_TAP0"
+		(shape passive)
+		(at 139.7 325.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4ff16f31-eb7b-461f-bfd0-9160299e7154")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_WE_B_S0"
+		(shape passive)
+		(at 109.22 304.8 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "52594c0a-807f-49f4-a919-c076caafad35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA1_S0"
+		(shape passive)
+		(at 109.22 254 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5335c066-dd31-4b69-8ce1-402456511910")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_TERM_N"
+		(shape passive)
+		(at 347.98 368.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "541b5fbe-f475-44b5-b7c6-c336c3dffba6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A11_TAP0"
+		(shape passive)
+		(at 139.7 198.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "54f98e8c-3bb2-4a6d-ad20-b9ed863049f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A1_TAP0"
+		(shape passive)
+		(at 139.7 71.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "57b9a77e-d5ba-46c4-9daa-59490c21ca96")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_ODT_S0"
+		(shape passive)
+		(at 109.22 342.9 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "591fb922-eb3c-463e-b55d-f45a70b43081")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA0_TERM"
+		(shape passive)
+		(at 347.98 241.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5b402362-ccd2-4683-9427-c4d99246737c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A1_TAP1"
+		(shape passive)
+		(at 342.9 71.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5e4a74a5-76b2-4d96-8b47-0f431dd2124c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA0_TAP1"
+		(shape passive)
+		(at 342.9 248.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5eec4c89-48bc-40c7-a017-1c97f074a70e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A0_TAP0"
+		(shape passive)
+		(at 139.7 58.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6410b657-d655-4e44-ad7f-c570f5e6e647")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CS_B_S0"
+		(shape passive)
+		(at 109.22 317.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "66d8202e-a22c-4470-a7e1-1f357fbf3493")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A1_TERM"
+		(shape passive)
+		(at 347.98 63.5 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "678b8304-5cdf-4f47-9eda-eaf751b0f157")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_ODT_TAP0"
+		(shape passive)
+		(at 139.7 350.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "681681da-bf05-4925-a99d-9c39db2e893e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_TAP1_P"
+		(shape passive)
+		(at 342.9 363.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6a83525d-dbbe-4e22-bcd1-e576da9eb686")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA2_TERM"
+		(shape passive)
+		(at 347.98 266.7 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6ab645a2-379b-43a3-b85b-14d63441775f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A9_TAP0"
+		(shape passive)
+		(at 139.7 172.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6b01d31a-00df-4aa0-8181-d5867f578bae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA2_S0"
+		(shape passive)
+		(at 109.22 266.7 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "6bc63aef-9d25-42ee-8785-dc7d1f5d1eea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A11_TAP1"
+		(shape passive)
+		(at 342.9 198.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "73503802-44a5-4ade-9cd1-6fc03e69a7f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A14_TAP0"
+		(shape passive)
+		(at 139.7 236.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "769ec86d-6807-4c7a-9eeb-de2ee79423d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_TAP0_P"
+		(shape passive)
+		(at 139.7 363.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "76d6cb4e-2e1a-40d5-9775-f7af8225f83d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_RAS_B_TERM"
+		(shape passive)
+		(at 347.98 292.1 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "784fd8a6-2646-44aa-8940-aad21230ef97")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_ODT_S1"
+		(shape passive)
+		(at 228.6 339.09 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "792d140c-29c0-4e4f-8f72-fb5dfc6a5a17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 339.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CS_B_S1"
+		(shape passive)
+		(at 228.6 313.69 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7ac48443-14f8-4fb1-8e1d-c4fbca065190")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 313.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A4_TAP1"
+		(shape passive)
+		(at 342.9 109.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7b5d9b31-ce59-445d-acbb-169c52bc5ad2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CKE_S1"
+		(shape passive)
+		(at 228.6 326.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7b75b92e-bf3d-45f4-b833-c4e3f084d4c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_S0_N"
+		(shape passive)
+		(at 109.22 368.3 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "7d8d9d28-bad1-40ca-889f-6ef7d7d917cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A2_TERM"
+		(shape passive)
+		(at 347.98 76.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7ee80aab-ead2-4ebd-bd2e-f51c2a7d402b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A12_TERM"
+		(shape passive)
+		(at 347.98 203.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7f3edaa7-f3b9-4196-aa0d-8f1341d6ab58")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A3_TERM"
+		(shape passive)
+		(at 347.98 88.9 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8000c785-6711-4fce-8307-07ba42f5e14c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A8_TAP0"
+		(shape passive)
+		(at 139.7 160.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "82ce1d3a-82ee-49f9-af55-29266a336bc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A4_TERM"
+		(shape passive)
+		(at 347.98 101.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "84f84cbf-3191-48ad-b467-c74fb0a36038")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A9_S1"
+		(shape passive)
+		(at 228.6 161.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "90195eea-c8ad-48f9-b08b-47fc1ed2d382")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA2_TAP1"
+		(shape passive)
+		(at 342.9 274.32 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "90cacfc7-096c-4561-a005-07c8e2669e4c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A13_TAP1"
+		(shape passive)
+		(at 342.9 223.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "969f5330-2206-4cde-9310-d482321c30c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A8_TERM"
+		(shape passive)
+		(at 347.98 152.4 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9766eaf1-3b2d-4ccd-b1e0-9dca6ed654f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_S0_P"
+		(shape passive)
+		(at 109.22 355.6 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "977dfeaa-889b-4882-b39a-f2f41e777161")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A11_TERM"
+		(shape passive)
+		(at 347.98 190.5 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "98c8b8e4-46d5-4bb4-868c-80811f2eee2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A8_TAP1"
+		(shape passive)
+		(at 342.9 160.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9efcf609-3275-4d9c-ab03-6f6d6cc91b92")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A12_TAP0"
+		(shape passive)
+		(at 139.7 210.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9f79daba-5625-473e-af83-258ecd5b22f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA2_TAP0"
+		(shape passive)
+		(at 139.7 274.32 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a156de55-062b-4a6c-a703-92307d03a8eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A6_TAP0"
+		(shape passive)
+		(at 139.7 134.62 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a1ea725f-5c76-4f13-9567-efd08d7ea4bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CAS_B_TAP1"
+		(shape passive)
+		(at 342.9 287.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a2002169-cc91-460b-95c1-c145a11f427f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A10_TERM"
+		(shape passive)
+		(at 347.98 177.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a45eacb7-0ac4-4a83-a9db-38c6423299dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A7_TAP1"
+		(shape passive)
+		(at 342.9 147.32 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a93ef170-190c-4905-a2e1-5250975a9f11")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A6_S1"
+		(shape passive)
+		(at 228.6 123.19 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "af3547af-a5e6-4434-9e40-dc6178b07eb4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CAS_B_S0"
+		(shape passive)
+		(at 109.22 279.4 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "b04acd5c-ceda-4167-9d9a-dec4fb7b3732")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A5_S0"
+		(shape passive)
+		(at 109.22 114.3 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "b1f49b99-f52f-4e65-9a29-9b1f71dd1306")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A11_S0"
+		(shape passive)
+		(at 109.22 190.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "b44a4f08-e4e7-4330-8e98-7b0b09c9093d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A5_TERM"
+		(shape passive)
+		(at 347.98 114.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b5067115-4197-46d2-a698-00b61f037262")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A7_S1"
+		(shape passive)
+		(at 228.6 135.89 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b52ad384-6600-4f9e-8aee-c5d001b6dde2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A6_TERM"
+		(shape passive)
+		(at 347.98 127 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b5a2b12c-188c-4981-a7fd-70442039c5da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A5_TAP0"
+		(shape passive)
+		(at 139.7 121.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ba315e51-b3ba-4519-a3c5-05071644594e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A4_S0"
+		(shape passive)
+		(at 109.22 101.6 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "bbe6a08a-bb24-4dce-a731-5861968b9435")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A13_S1"
+		(shape passive)
+		(at 228.6 212.09 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "bdc0de0a-b3d0-42bb-906d-ca608493da45")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A5_TAP1"
+		(shape passive)
+		(at 342.9 121.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "bdef3258-fc65-438e-b881-515bb57acd78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A0_TERM"
+		(shape passive)
+		(at 347.98 50.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "be116dc6-4f26-4113-aa60-718f9db0e899")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A10_S0"
+		(shape passive)
+		(at 109.22 177.8 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "bef38af1-818f-432f-85e3-e683ab184910")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_WE_B_TAP0"
+		(shape passive)
+		(at 139.7 312.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c260d841-45e7-4169-b362-513d2ff06b0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A10_TAP0"
+		(shape passive)
+		(at 139.7 185.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c44b44cd-bcd6-4de1-b25f-7162f9b20521")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CKE_TERM"
+		(shape passive)
+		(at 347.98 330.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c58c84f2-0fad-49d6-b1b2-f5dfb2d2a121")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A4_S1"
+		(shape passive)
+		(at 228.6 97.79 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c6d959fc-1c94-4ff5-9e8d-b115e06bf651")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_ODT_TAP1"
+		(shape passive)
+		(at 342.9 350.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c7a50caf-e4d8-4968-90b2-43af98d6516f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA1_S1"
+		(shape passive)
+		(at 228.6 250.19 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c7d8523e-90b9-4c70-8ff4-40fe80dd587d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A6_S0"
+		(shape passive)
+		(at 109.22 127 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "c89f1b6c-c8fc-4568-8d73-f9371c30b50f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_ODT_TERM"
+		(shape passive)
+		(at 347.98 342.9 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c8a95a92-1429-47a1-9de1-67abec1da93e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A12_TAP1"
+		(shape passive)
+		(at 342.9 210.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c9ae110f-836a-4b51-85ea-05f2f6a9a3c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A7_TERM"
+		(shape passive)
+		(at 347.98 139.7 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ca82a243-2e97-478e-91b2-c2a03fa83593")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CAS_B_TERM"
+		(shape passive)
+		(at 347.98 279.4 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ccb2fbf3-8b01-46f5-ac9a-e52c4bba2398")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_RAS_B_S1"
+		(shape passive)
+		(at 228.6 288.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d0df4118-c576-450b-bd78-f6f91695bd64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A0_S0"
+		(shape passive)
+		(at 109.22 50.8 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "d294b168-af62-47d6-b0c6-fd146ca17ff8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A12_S1"
+		(shape passive)
+		(at 228.6 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d2a4f69e-2f66-437e-9f4d-2eec649e0a87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A14_TERM"
+		(shape passive)
+		(at 347.98 228.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d5eca4aa-8c81-46c5-b89b-3a3d7b764fea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A1_S1"
+		(shape passive)
+		(at 228.6 59.69 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d80da171-a695-4991-a7fb-accd0bc14067")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A8_S1"
+		(shape passive)
+		(at 228.6 148.59 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d8573022-eb3a-41cc-8e1e-cff9e0ca914e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A9_TAP1"
+		(shape passive)
+		(at 342.9 172.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "df091eda-a307-49b1-89bf-554cc8376d21")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA2_S1"
+		(shape passive)
+		(at 228.6 262.89 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "df8597d4-f640-42f4-8695-f1b45e67b87e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A3_TAP1"
+		(shape passive)
+		(at 342.9 96.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e0107f57-087d-4353-921f-4c397b8110ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA0_TAP0"
+		(shape passive)
+		(at 139.7 248.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e17a8347-4798-40a0-b3d7-69611c135640")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A13_TERM"
+		(shape passive)
+		(at 347.98 215.9 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e6d57f81-d3ec-496d-bc9b-4c0e204fbfd0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_BA1_TAP0"
+		(shape passive)
+		(at 139.7 261.62 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ea067d1a-ae4b-45d0-b877-5ec3d9cba32c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A5_S1"
+		(shape passive)
+		(at 228.6 110.49 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "eaa1f93c-7233-4031-971d-4994486f6632")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A9_TERM"
+		(shape passive)
+		(at 347.98 165.1 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "eaecc50e-7933-4295-9173-0e998199f935")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A2_TAP1"
+		(shape passive)
+		(at 342.9 83.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ee619d54-e999-4dff-ad44-ac9524eca1ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_A2_S0"
+		(shape passive)
+		(at 109.22 76.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "ef8f98c6-cba2-4a5f-9253-177e8d7857a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CS_B_TERM"
+		(shape passive)
+		(at 347.98 317.5 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "f5921f76-369c-473c-a569-904746ca7584")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CAS_B_S1"
+		(shape passive)
+		(at 228.6 275.59 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "f729ace9-9980-4c01-8226-5f48481d9526")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_CLK_TAP1_N"
+		(shape passive)
+		(at 342.9 375.92 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fb2acfef-0ab5-474c-9511-c8beddf49a5c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 375.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PL_DDR_WE_B_TAP1"
+		(shape passive)
+		(at 342.9 312.42 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fd8ed48f-3bc6-4a6b-b8d4-fe6f25ffd991")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 312.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0ecbe1c1-e494-4f1c-8d26-801363cfc00a")
+		(property "Reference" "NT2017"
+			(at 127 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2017"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "281554f5-3409-44c5-87fa-c2bddff61a18")
+		)
+		(pin "2"
+			(uuid "a6537c2f-e99f-4fb9-b7cd-5b1c180683a8")
+		)
+		(pin "3"
+			(uuid "f2381d0c-1f9b-43af-8802-878ae5c1aa70")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "140dd754-2ccf-483d-9f55-f92794296a0e")
+		(property "Reference" "NT2042"
+			(at 330.2 365.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2042"
+			(at 330.2 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1bcc38e-c80f-48b6-9833-de2c82a70d05")
+		)
+		(pin "2"
+			(uuid "e4f498ae-486d-4866-9794-97062949dd78")
+		)
+		(pin "3"
+			(uuid "dfa5e846-f9cc-49b6-ace9-d916d0a592e3")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "18f6998b-6df3-4edd-b67d-0fde56a7e004")
+		(property "Reference" "NT2015"
+			(at 127 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2015"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "500d59bd-bf21-4c5d-8302-0084e7fa370b")
+		)
+		(pin "2"
+			(uuid "c92eb63d-8d52-4f4a-ab9a-f3742de01c30")
+		)
+		(pin "3"
+			(uuid "c550e046-f5b5-4809-ac55-506bd5a67c45")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1d0e75c2-f51f-43e0-803f-19fbc80ebf11")
+		(property "Reference" "NT2035"
+			(at 127 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2035"
+			(at 127 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e05a8649-1fa1-4232-b289-53970d36823d")
+		)
+		(pin "2"
+			(uuid "8377e78e-0d48-489f-9c47-77dbdf6e2c4a")
+		)
+		(pin "3"
+			(uuid "fea317b8-2243-4d36-ba20-686cec6f0110")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 355.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "22d7def1-6eaa-44e3-ba3d-7d6ff44802bc")
+		(property "Reference" "NT2044"
+			(at 330.2 353.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2044"
+			(at 330.2 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40fd2753-5ba3-4f2c-823d-3b7f901774e1")
+		)
+		(pin "2"
+			(uuid "fffb2288-2fe5-4fe0-a37d-a09b7e78547a")
+		)
+		(pin "3"
+			(uuid "18ea7d67-9741-4fbb-84ec-c2551b54bda6")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 330.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2a66a312-3017-4d30-99e5-318411a56048")
+		(property "Reference" "NT2039"
+			(at 127 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2039"
+			(at 127 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abcd776c-4535-4dd3-83d6-f788584381c4")
+		)
+		(pin "2"
+			(uuid "95f77003-a0a3-4eb1-bee0-bfa21fe1451e")
+		)
+		(pin "3"
+			(uuid "14211e98-559e-4676-b741-e53cc5bc2f62")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2b028f69-2292-46b8-b156-7cb95d90fa7f")
+		(property "Reference" "NT2006"
+			(at 330.2 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2006"
+			(at 330.2 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0196e70-40d1-4116-8ace-ad5253d8286f")
+		)
+		(pin "2"
+			(uuid "25668ab3-bd86-4a9d-9ff6-0f214c142672")
+		)
+		(pin "3"
+			(uuid "951d9f92-dfef-465f-bd37-a383223d3ed7")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "32ef7c80-e330-4fca-ab39-23dfbbc1159c")
+		(property "Reference" "NT2014"
+			(at 330.2 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2014"
+			(at 330.2 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9604879-65d8-43db-a206-4d39e057488b")
+		)
+		(pin "2"
+			(uuid "b9e6a872-5d9a-4c9f-9f8b-fc40ea9056cd")
+		)
+		(pin "3"
+			(uuid "c05b54e7-60ac-4336-9b9b-d4aeb50f5282")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "33160ff3-a5b9-406c-9b84-8e001d3257c7")
+		(property "Reference" "NT2030"
+			(at 330.2 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2030"
+			(at 330.2 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77be33a9-3c2d-4a64-bef1-197969a3fae1")
+		)
+		(pin "2"
+			(uuid "344b6bdb-3fd9-4b25-a942-77e8491eeef1")
+		)
+		(pin "3"
+			(uuid "b05966f8-76eb-41ac-8611-b4bb1d7e0059")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 304.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "346a9aa8-41bd-4eef-8273-58e5cc5f3ddb")
+		(property "Reference" "NT2052"
+			(at 330.2 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2052"
+			(at 330.2 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bfca99fc-b3e7-473f-8bd6-17c87bc0fd71")
+		)
+		(pin "2"
+			(uuid "bb5efe46-e3f7-4448-9131-90476973ad74")
+		)
+		(pin "3"
+			(uuid "861fb328-86a6-49b0-8262-d703e796f1de")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 279.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "36c5d79d-58da-4503-8d16-159513df4c4c")
+		(property "Reference" "NT2037"
+			(at 127 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2037"
+			(at 127 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2fa46b9-df2b-4427-bfaa-68804c861c65")
+		)
+		(pin "2"
+			(uuid "14f6dab5-3fc9-4d8f-bc24-1d6b6e23ebeb")
+		)
+		(pin "3"
+			(uuid "2647f986-6d8c-4e54-89d8-c9e7301a7be1")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "418c5db2-9f1a-4234-9764-8683d15ff1f2")
+		(property "Reference" "NT2027"
+			(at 127 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2027"
+			(at 127 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e15d3f6-32ab-4337-8154-09f07e8fe29d")
+		)
+		(pin "2"
+			(uuid "3006c328-5b04-4602-b849-31de7e58d831")
+		)
+		(pin "3"
+			(uuid "20281415-957a-48df-9126-ecd1ade722c8")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 304.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "4a9eb859-638f-470d-ad29-1da18cb4a618")
+		(property "Reference" "NT2051"
+			(at 127 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2051"
+			(at 127 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 304.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20720a3a-470e-4742-a59e-b6115db6fe25")
+		)
+		(pin "2"
+			(uuid "9ae6d310-d298-419c-ad24-9a84c05fdcca")
+		)
+		(pin "3"
+			(uuid "414255fe-250f-474d-a61d-9f9758c77592")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "571d1c5c-4de7-4505-8268-b714f593851e")
+		(property "Reference" "NT2005"
+			(at 127 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2005"
+			(at 127 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f3f2f72-69a3-4036-b7ad-99fcde432711")
+		)
+		(pin "2"
+			(uuid "1148241c-58e4-4fab-8d7a-25fb1e4c0d8c")
+		)
+		(pin "3"
+			(uuid "c53b0786-face-4a88-a426-28747d80a8cb")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "642b0970-c665-439f-a8ab-5ca7d87370bd")
+		(property "Reference" "NT2032"
+			(at 330.2 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2032"
+			(at 330.2 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d169f589-8059-487f-9bca-40e4fbaae1dd")
+		)
+		(pin "2"
+			(uuid "c07afc70-b677-4d92-b8b9-fefe9d74f72c")
+		)
+		(pin "3"
+			(uuid "f0fc4f99-5858-4ce7-9ff5-42b3a8523bc0")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "647747ed-99f7-4e9c-823a-7a23352eaec6")
+		(property "Reference" "NT2026"
+			(at 330.2 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2026"
+			(at 330.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9b5275e-4e8c-4c10-8536-1412e3c6a843")
+		)
+		(pin "2"
+			(uuid "74933843-520c-445c-b54b-cbcacc669516")
+		)
+		(pin "3"
+			(uuid "326bef09-0053-4517-8f0c-cdbff6590ff2")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6737bb28-f77a-4d46-ae48-987d931fa650")
+		(property "Reference" "NT2011"
+			(at 127 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2011"
+			(at 127 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c15c1d57-2ca7-4bc9-9ec9-cd9a4b940fb6")
+		)
+		(pin "2"
+			(uuid "ada0154c-c08e-4523-b753-d24ff14dced0")
+		)
+		(pin "3"
+			(uuid "ec4ae962-3279-4641-9a81-607eef879979")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6dd5dfb7-7c05-46e2-bee9-734bf5da4cc3")
+		(property "Reference" "NT2013"
+			(at 127 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2013"
+			(at 127 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8415c6bd-e3cd-4e45-8eae-368b4916492a")
+		)
+		(pin "2"
+			(uuid "5cbb4b09-105c-4383-bbcb-4026733b7396")
+		)
+		(pin "3"
+			(uuid "92ed23fa-b9fa-4e32-9f0e-c0d73755f8cc")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6fb5cd32-07a5-436e-9ae9-ce54552bb904")
+		(property "Reference" "NT2049"
+			(at 127 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2049"
+			(at 127 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d548f559-7494-45c7-b3e4-917bc4a1340e")
+		)
+		(pin "2"
+			(uuid "3f7b78ee-94ae-4df7-92e2-cf5341bd37d5")
+		)
+		(pin "3"
+			(uuid "0c9eed63-deff-49d5-9331-976c53fec2ca")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 317.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8a637be3-6a77-42eb-8433-9b14bbdc1e36")
+		(property "Reference" "NT2045"
+			(at 127 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2045"
+			(at 127 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 317.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 317.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77940c31-69f3-4a48-a4c8-a3d6e963d2c2")
+		)
+		(pin "2"
+			(uuid "59d8fda7-db77-44ca-a8b4-a1b90140ca7f")
+		)
+		(pin "3"
+			(uuid "57b9d39e-b2de-4832-be0e-2813654bb902")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8e2c541d-91d7-4c53-9079-ea10f9f05054")
+		(property "Reference" "NT2007"
+			(at 127 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2007"
+			(at 127 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9ef0d7d-89ca-4e7a-b7cd-dfee94959553")
+		)
+		(pin "2"
+			(uuid "d80da7d4-42d3-4404-9c70-f55ba7120911")
+		)
+		(pin "3"
+			(uuid "82964290-48e0-47d1-912f-ee1d5ede981b")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "90d40135-d05f-420e-b20f-1bc885ab9610")
+		(property "Reference" "NT2025"
+			(at 127 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2025"
+			(at 127 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4307e6c-a52b-4fec-8eab-3c707bd51852")
+		)
+		(pin "2"
+			(uuid "106d55a4-3f89-4f48-890e-cffe87771320")
+		)
+		(pin "3"
+			(uuid "aecf6f9a-1e7f-4c15-b1bd-ebefa1f8ecff")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9474f15b-15c9-45a1-a9f5-3543b7fe60f4")
+		(property "Reference" "NT2002"
+			(at 330.2 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2002"
+			(at 330.2 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "051ae129-d37a-4fbc-8ab5-c459137236cc")
+		)
+		(pin "2"
+			(uuid "627e665a-da2e-40c7-a076-29a25bb84855")
+		)
+		(pin "3"
+			(uuid "0b7db152-f41d-47aa-97f3-3f25127d263f")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "963093cf-7ba0-40a6-bebe-6472705075d0")
+		(property "Reference" "NT2008"
+			(at 330.2 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2008"
+			(at 330.2 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3d5eba2-6599-4f79-a001-d435a04c3ad1")
+		)
+		(pin "2"
+			(uuid "325ffae5-2b37-4362-86e7-81641e9bb4c1")
+		)
+		(pin "3"
+			(uuid "dc550aa2-3e6d-4338-917b-2fcd59dbf875")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "99edacb5-7fed-4d81-8d41-02c2aee43b63")
+		(property "Reference" "NT2020"
+			(at 330.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2020"
+			(at 330.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8ede611-4982-42fd-8fae-af958195b584")
+		)
+		(pin "2"
+			(uuid "f6e24870-8ef8-4f56-a134-4bb33ab608f8")
+		)
+		(pin "3"
+			(uuid "feb845b3-e933-4bf9-aa6d-91c254d21fe4")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9ac2eefb-699f-4bd2-9212-43eea43c1d06")
+		(property "Reference" "NT2016"
+			(at 330.2 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2016"
+			(at 330.2 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efb66e2d-2323-41a5-98a9-aa82de07b846")
+		)
+		(pin "2"
+			(uuid "4f115b6e-a49d-4c4a-9f2f-58208703c69d")
+		)
+		(pin "3"
+			(uuid "9e3a6064-36f1-4288-9cb4-b4f1349f50f9")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 355.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "9dc70868-8c6e-492c-8ddc-9579a7b402ba")
+		(property "Reference" "NT2043"
+			(at 127 353.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2043"
+			(at 127 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7bbcca7-25c3-4e4b-9d0e-e93bb9918310")
+		)
+		(pin "2"
+			(uuid "2b63fd7e-351b-4008-b590-61e3dba4dcfe")
+		)
+		(pin "3"
+			(uuid "62e71031-a96a-4327-9ff8-39de40d379c8")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a239e288-19b2-45a0-bf26-3e64eb464b95")
+		(property "Reference" "NT2036"
+			(at 330.2 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2036"
+			(at 330.2 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed8939c8-36df-4117-a7b5-9bc32c80b194")
+		)
+		(pin "2"
+			(uuid "58e51bc2-a248-4253-aac9-a6886e824e5c")
+		)
+		(pin "3"
+			(uuid "0caac737-95e6-4bc6-9e9e-19298c1ac622")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a700e649-db99-4a4a-b97b-168a094a7861")
+		(property "Reference" "NT2003"
+			(at 127 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2003"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6873cea5-3c11-4dc0-8aa4-2cfa4c374a10")
+		)
+		(pin "2"
+			(uuid "c3891caf-1057-4860-9352-e546995a2497")
+		)
+		(pin "3"
+			(uuid "3b8e1da2-7d3a-43ce-b98d-97985bbd01e6")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 342.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a79d764f-4eec-4863-9168-12a2c6c0a089")
+		(property "Reference" "NT2047"
+			(at 127 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2047"
+			(at 127 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec2b4f4d-3e8b-47d9-bc84-be1957f88707")
+		)
+		(pin "2"
+			(uuid "167c1954-bf20-49e8-a5f9-ec3038d7f82c")
+		)
+		(pin "3"
+			(uuid "8c95ce60-0749-4e11-8a1d-f99abf223c2a")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ad9e0736-4378-4206-a285-85ae0e097d04")
+		(property "Reference" "NT2022"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2022"
+			(at 330.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27381e50-bca9-4cc4-a8a9-ad7463428066")
+		)
+		(pin "2"
+			(uuid "2d596759-62c9-46eb-a31f-48e086349150")
+		)
+		(pin "3"
+			(uuid "b218e736-3507-4c8c-a76b-03844ec1edc0")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 330.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b0f7b9c0-541d-4aff-92cd-1d88d7b5ab2d")
+		(property "Reference" "NT2040"
+			(at 330.2 327.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2040"
+			(at 330.2 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c139f1f-4527-4199-a252-432f8cfac4b5")
+		)
+		(pin "2"
+			(uuid "1e967139-e438-43f1-904e-ae88a68da8a8")
+		)
+		(pin "3"
+			(uuid "7b105a70-1234-4e61-a8a8-c13f685d2670")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b2b3e294-75fc-45ac-8aec-4d23cb40bd25")
+		(property "Reference" "NT2023"
+			(at 127 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2023"
+			(at 127 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57ea94a6-5f4b-4639-846f-989662880f33")
+		)
+		(pin "2"
+			(uuid "0da88bfc-7fd9-4305-8083-d8fff1ac393e")
+		)
+		(pin "3"
+			(uuid "ef0d8c65-fba6-4936-8504-2b884a384358")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b31740a1-15c3-4d29-ae2b-2eec8c7aaa0c")
+		(property "Reference" "NT2041"
+			(at 127 365.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2041"
+			(at 127 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7895a27d-6d1a-4c3d-a63a-07c1e2e4c9e4")
+		)
+		(pin "2"
+			(uuid "3b214b6d-28e6-4c9f-aeba-405163e40118")
+		)
+		(pin "3"
+			(uuid "3d9c091e-2fbe-42dc-8bed-987677f751da")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 342.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b8e37ae9-0b63-4878-b61d-d5f44a5d7e8a")
+		(property "Reference" "NT2048"
+			(at 330.2 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2048"
+			(at 330.2 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a6564c4-dafa-4fc5-be80-93feabb72e9a")
+		)
+		(pin "2"
+			(uuid "95f9ebb4-d6d9-4515-9699-fe41fbf6d130")
+		)
+		(pin "3"
+			(uuid "8712fee1-2c48-4951-a348-549d505a6b58")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "beecf47c-259e-4dca-89f0-1a037c7c52ef")
+		(property "Reference" "NT2033"
+			(at 127 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2033"
+			(at 127 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3efd361-a862-4194-b3c1-7384ca1479c1")
+		)
+		(pin "2"
+			(uuid "0b2331bd-9176-4caa-967c-49330c977feb")
+		)
+		(pin "3"
+			(uuid "0bebe528-399a-4c05-b728-5f9bd223c657")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bf6406de-e7d7-4480-831f-a21955e7c71a")
+		(property "Reference" "NT2010"
+			(at 330.2 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2010"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f124d79-72d1-42e1-acc6-5ddea4dbd569")
+		)
+		(pin "2"
+			(uuid "0e15435d-c15e-43d4-a22b-2c61898c5438")
+		)
+		(pin "3"
+			(uuid "534c41bd-a7cb-4827-aa75-127a5dbb4f99")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bfd2ef5c-567b-4ff7-9b49-a7cd887bf163")
+		(property "Reference" "NT2012"
+			(at 330.2 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2012"
+			(at 330.2 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b42a8ffb-0597-46d3-999f-4e431da0802e")
+		)
+		(pin "2"
+			(uuid "a24bb8eb-5429-4210-ae78-0d94ffb5a2ff")
+		)
+		(pin "3"
+			(uuid "545a637f-309e-4deb-baf2-5b0a8d0860ee")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "cf6ee527-5b12-4562-ade6-aed41d3df599")
+		(property "Reference" "NT2001"
+			(at 127 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2001"
+			(at 127 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78f929c6-4cd5-430f-bf0a-cb68669a4586")
+		)
+		(pin "2"
+			(uuid "bff1cb7f-9567-4375-a1ae-27a9367f5f39")
+		)
+		(pin "3"
+			(uuid "f876f943-4d32-4e2c-b842-21e1762e60e7")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d23515c7-42c2-4f4a-a700-7da895065111")
+		(property "Reference" "NT2019"
+			(at 127 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2019"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8f6f58c-7b1c-4d36-bd18-d4105aab4bf9")
+		)
+		(pin "2"
+			(uuid "047ed181-f23d-40b2-a05e-5e7925acf62e")
+		)
+		(pin "3"
+			(uuid "47753f82-5d14-48ea-90b1-4624d720a632")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d4d3316a-2581-4fc4-9635-f5afa0a75846")
+		(property "Reference" "NT2050"
+			(at 330.2 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2050"
+			(at 330.2 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5459c8d0-fd52-4152-9aac-527610057112")
+		)
+		(pin "2"
+			(uuid "abb43067-3c81-43f5-8a41-980699d7d524")
+		)
+		(pin "3"
+			(uuid "7b46987e-d323-47ba-8ec2-7a6fc3be729b")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "dc5b6480-ff12-445e-b990-b856a2b6bda8")
+		(property "Reference" "NT2018"
+			(at 330.2 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2018"
+			(at 330.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "720ff8c7-fcdb-4b1d-b59c-d36657d026fa")
+		)
+		(pin "2"
+			(uuid "8e4d002d-233d-47fd-8561-fb1ff7154e16")
+		)
+		(pin "3"
+			(uuid "55b0ec3d-27a5-4638-bd61-be2d88e78e8f")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ddc1da43-9a3b-4b53-913e-7e6866ff8920")
+		(property "Reference" "NT2028"
+			(at 330.2 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2028"
+			(at 330.2 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7da1679-be27-43a6-af4d-474cee32213d")
+		)
+		(pin "2"
+			(uuid "b6200a4a-7547-4bd8-916a-238109059e3d")
+		)
+		(pin "3"
+			(uuid "91c6aef0-5380-4427-b745-d0a6c3e131f6")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "de66e66d-e855-4f37-8a72-ee3c3a1c3d81")
+		(property "Reference" "NT2031"
+			(at 127 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2031"
+			(at 127 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93cce69d-0e13-4b5b-8d95-ac951bcc30e8")
+		)
+		(pin "2"
+			(uuid "e56f7f7a-c9ff-4c95-a115-6a9e81785379")
+		)
+		(pin "3"
+			(uuid "658ffafe-10fa-4f93-87da-56987e63993a")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e88b7e9c-db70-4a86-b7c2-953a2fd96ac2")
+		(property "Reference" "NT2004"
+			(at 330.2 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2004"
+			(at 330.2 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47512eb6-62d7-44f7-9e2f-4960bfa530a5")
+		)
+		(pin "2"
+			(uuid "63a7dd1a-d4f4-42c1-9017-95d59ddc427b")
+		)
+		(pin "3"
+			(uuid "92fdea6f-ef2c-4ede-be16-f624c63e6fd5")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ebdc95bf-f61a-4824-a85d-7cf26cd2079a")
+		(property "Reference" "NT2021"
+			(at 127 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2021"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "509ecb14-2986-4692-ab6e-1c2e2bbcdebf")
+		)
+		(pin "2"
+			(uuid "35001e32-802c-4204-9182-69501f460afc")
+		)
+		(pin "3"
+			(uuid "1abd9c76-1b8e-46cb-ab62-b938f9521d46")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 279.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ed988849-d292-4caa-a0f1-8a64ab85cd2a")
+		(property "Reference" "NT2038"
+			(at 330.2 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2038"
+			(at 330.2 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 279.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "952e12db-b989-44b2-bedf-460d2cc6ffe0")
+		)
+		(pin "2"
+			(uuid "319d2020-eb7c-4ec8-b595-fd9f32ed8111")
+		)
+		(pin "3"
+			(uuid "5f567988-b405-4f93-a4c7-ddb54a4d8af9")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f143dbd4-fdec-424e-baf9-314898a1be65")
+		(property "Reference" "NT2029"
+			(at 127 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2029"
+			(at 127 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a575ed0-18a6-4d9d-b20a-5c70018558cd")
+		)
+		(pin "2"
+			(uuid "6a9a4d66-2163-4e0d-ad28-d6805d5dd633")
+		)
+		(pin "3"
+			(uuid "f99479ae-0305-433e-a682-d128f1678d40")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f158dca7-1067-49d3-b848-0a439f9ac43d")
+		(property "Reference" "NT2024"
+			(at 330.2 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2024"
+			(at 330.2 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edf4be6c-8558-4ea5-8919-4b77d87e6493")
+		)
+		(pin "2"
+			(uuid "5dc31f9f-7f45-4d57-b549-da9e836b8087")
+		)
+		(pin "3"
+			(uuid "9405c3ef-dd59-413c-9399-ac967fba084c")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f2864974-b137-469b-8411-c76fc83d91e7")
+		(property "Reference" "NT2034"
+			(at 330.2 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2034"
+			(at 330.2 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c74d1d6-1c3c-47e9-82cc-af4366c3858b")
+		)
+		(pin "2"
+			(uuid "e836a535-f742-4cb8-93ea-0d891c078849")
+		)
+		(pin "3"
+			(uuid "af882512-f444-4a68-9ecb-f718855a1208")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 127 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f79479cc-8580-4085-807c-fa0bf842962e")
+		(property "Reference" "NT2009"
+			(at 127 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 127 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2009"
+			(at 127 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18ed7bb9-0188-4020-9396-45e4c6ae2887")
+		)
+		(pin "2"
+			(uuid "ed733712-80b3-418a-9872-74ba24d033f6")
+		)
+		(pin "3"
+			(uuid "718a84ae-e7f2-4b19-9f6d-bd9e9749b440")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NetTieDDR:FlyByTap_3")
+		(at 330.2 317.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "fd3c99d3-6f60-4017-ba7f-c0199fe09f8e")
+		(property "Reference" "NT2046"
+			(at 330.2 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "FlyByTap_3"
+			(at 330.2 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTieDDR:NT_NT2046"
+			(at 330.2 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 317.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 317.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa163d71-093e-4739-a00b-a00fa7fd3b5b")
+		)
+		(pin "2"
+			(uuid "fdff1720-35e4-492b-89d7-7b7c840c5391")
+		)
+		(pin "3"
+			(uuid "bfad7565-b7e3-42c2-97ff-1cf480787db5")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/eb5a1a07-eb39-47ed-b068-92d3000d734a"
+					(reference "NT2046")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

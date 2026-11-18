@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "HiroseFX8")(type "KiCad")(uri "${KIPRJMOD}/libraries/HiroseFX8/HiroseFX8.kicad_sym")(options "")(descr "Hirose FX8 local 120-contact connector library"))
+  (lib (name "KLM8G1GEME")(type "KiCad")(uri "${KIPRJMOD}/libraries/KLM8G1GEME/KLM8G1GEME.kicad_sym")(options "")(descr "Samsung KLM8G1GEME-B041 eMMC 153-ball library"))
+  (lib (name "NetTieDDR")(type "KiCad")(uri "${KIPRJMOD}/libraries/NetTieDDR/NetTieDDR.kicad_sym")(options "")(descr "DDR Fly-by copper net ties; no assembled parts"))
+  (lib (name "SN74AHCT1G14")(type "KiCad")(uri "${KIPRJMOD}/libraries/SN74AHCT1G14/SN74AHCT1G14.kicad_sym")(options "")(descr "SN74AHCT1G14 project library"))
+  (lib (name "TPS3106")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS3106/TPS3106.kicad_sym")(options "")(descr "TPS3106 project library"))
+  (lib (name "TPS62826")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS62826/TPS62826.kicad_sym")(options "")(descr "TPS62826 project library"))
+  (lib (name "Zynq7035")(type "KiCad")(uri "${KIPRJMOD}/libraries/Zynq7035/Zynq7035.kicad_sym")(options "")(descr "Project Zynq-7035 symbol"))
+)

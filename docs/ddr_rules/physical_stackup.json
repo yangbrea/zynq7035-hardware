@@ -1,0 +1,138 @@
+{
+  "name": "Huaqiu08161103-1080",
+  "nominal_order_thickness_mm": 1.6,
+  "manufacturer_display": "8 layers; outer 1oz, inner 1oz; nominal 1.6mm",
+  "copper_dielectric_total_mm": 1.564386,
+  "kicad_including_mask_mm": 1.589786,
+  "layer_roles": [
+    {
+      "layer": "F.Cu",
+      "name": "L1_SIGNAL",
+      "type": "signal"
+    },
+    {
+      "layer": "In1.Cu",
+      "name": "L2_GND",
+      "type": "power"
+    },
+    {
+      "layer": "In2.Cu",
+      "name": "L3_HS_SIGNAL",
+      "type": "signal"
+    },
+    {
+      "layer": "In3.Cu",
+      "name": "L4_POWER",
+      "type": "power"
+    },
+    {
+      "layer": "In4.Cu",
+      "name": "L5_GND",
+      "type": "power"
+    },
+    {
+      "layer": "In5.Cu",
+      "name": "L6_HS_SIGNAL",
+      "type": "signal"
+    },
+    {
+      "layer": "In6.Cu",
+      "name": "L7_GND",
+      "type": "power"
+    },
+    {
+      "layer": "B.Cu",
+      "name": "L8_SIGNAL",
+      "type": "signal"
+    }
+  ],
+  "layers": [
+    {
+      "kind": "copper",
+      "layer": "F.Cu",
+      "thickness_mm": 0.035052
+    },
+    {
+      "kind": "prepreg",
+      "thickness_mm": 0.064262,
+      "epsilon_r": 4.2,
+      "material": "1080 RC67%; default residual-copper pressing"
+    },
+    {
+      "kind": "copper",
+      "layer": "In1.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "core",
+      "thickness_mm": 0.105918,
+      "epsilon_r": 4.2,
+      "material": "0.17mm 1/1 including copper; net dielectric"
+    },
+    {
+      "kind": "copper",
+      "layer": "In2.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "prepreg",
+      "thickness_mm": 0.42799,
+      "epsilon_r": 4.2,
+      "material": "2x7628H RC53%; default residual-copper pressing"
+    },
+    {
+      "kind": "copper",
+      "layer": "In3.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "core",
+      "thickness_mm": 0.105918,
+      "epsilon_r": 4.2,
+      "material": "0.17mm 1/1 including copper; net dielectric"
+    },
+    {
+      "kind": "copper",
+      "layer": "In4.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "prepreg",
+      "thickness_mm": 0.42799,
+      "epsilon_r": 4.2,
+      "material": "2x7628H RC53%; default residual-copper pressing"
+    },
+    {
+      "kind": "copper",
+      "layer": "In5.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "core",
+      "thickness_mm": 0.105918,
+      "epsilon_r": 4.2,
+      "material": "0.17mm 1/1 including copper; net dielectric"
+    },
+    {
+      "kind": "copper",
+      "layer": "In6.Cu",
+      "thickness_mm": 0.032004
+    },
+    {
+      "kind": "prepreg",
+      "thickness_mm": 0.064262,
+      "epsilon_r": 4.2,
+      "material": "1080 RC67%; default residual-copper pressing"
+    },
+    {
+      "kind": "copper",
+      "layer": "B.Cu",
+      "thickness_mm": 0.035052
+    }
+  ],
+  "calculation_model": "Manufacturer default pressed dimensions and global Er=4.2; not unpressed PP thicknesses.",
+  "source": "https://www.hqpcb.com/quote/impedance",
+  "loss_tangent_note": "0.02 planning placeholder; not manufacturer characterization.",
+  "mask_thickness_mm": 0.0127,
+  "mask_epsilon_r": 3.5
+}

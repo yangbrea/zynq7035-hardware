@@ -1,0 +1,13 @@
+*-backups/
+.history/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+~*.lck
+_autosave-*
+_saved_*
+fp-info-cache
+__pycache__/
+.DS_Store
+Thumbs.db

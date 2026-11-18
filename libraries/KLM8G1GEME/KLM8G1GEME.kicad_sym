@@ -1,0 +1,951 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "KLM8G1GEME-B041"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "KLM8G1GEME-B041"
+			(at 0 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "KLM8G1GEME:KLM8G1GEME_B041_BGA153"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://14469692.s21i.faiusr.com/61/ABUIABA9GAAg2ZunqgYooNP-iQY.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Samsung 8GB eMMC 5.1; 153 FBGA 11.5x13mm 0.5mm pitch. VCC=VDDF, VCCQ=VDD; VDDI is internal regulator output, capacitor only."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Samsung KLM8G1GEME eMMC 8GB B041 FBGA153"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "KLM8G1GEME_B041_BGA153"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "KLM8G1GEME-B041_1_0"
+			(rectangle
+				(start -20.32 15.24)
+				(end 20.32 -15.24)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "KLM8G1GEME-B041_1_1"
+
+
+			(pin bidirectional line
+				(at 22.86 7.62 180)
+				(length 2.54)
+				(name "DAT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 5.08 180)
+				(length 2.54)
+				(name "DAT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 2.54 180)
+				(length 2.54)
+				(name "DAT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+			(pin bidirectional line
+				(at 22.86 0 180)
+				(length 2.54)
+				(name "DAT3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 -2.54 180)
+				(length 2.54)
+				(name "DAT4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 -5.08 180)
+				(length 2.54)
+				(name "DAT5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 -7.62 180)
+				(length 2.54)
+				(name "DAT6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 -10.16 180)
+				(length 2.54)
+				(name "DAT7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+			(pin power_out line
+				(at -22.86 -12.7 0)
+				(length 2.54)
+				(name "VDDI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+			(pin power_in line
+				(at -7.62 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+			(pin power_in line
+				(at 2.54 17.78 270)
+				(length 2.54)
+				(name "VCCQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			(pin power_in line
+				(at -15.24 17.78 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "E6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "E7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+			(pin power_in line
+				(at -12.7 17.78 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "F5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+			(pin power_in line
+				(at -2.54 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "G5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+			(pin output line
+				(at -22.86 -7.62 0)
+				(length 2.54)
+				(name "DS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "H5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "H10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+			(pin power_in line
+				(at -12.7 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "J5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 17.78 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "J10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+			(pin input line
+				(at -22.86 -2.54 0)
+				(length 2.54)
+				(name "~{RST_n}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "K5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+			(pin power_in line
+				(at 2.54 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "K8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 17.78 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "K9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+
+
+
+
+			(pin power_in line
+				(at 5.08 17.78 270)
+				(length 2.54)
+				(name "VCCQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "M4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 2.54 0)
+				(length 2.54)
+				(name "CMD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "M5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -22.86 7.62 0)
+				(length 2.54)
+				(name "CLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "M6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "N2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+			(pin power_in line
+				(at 7.62 17.78 270)
+				(length 2.54)
+				(name "VCCQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "N4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "N5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+
+
+
+			(pin power_in line
+				(at 10.16 17.78 270)
+				(length 2.54)
+				(name "VCCQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "P3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "P4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 12.7 17.78 270)
+				(length 2.54)
+				(name "VCCQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "P5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 12.7 -17.78 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "P6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+
+
+
+
+
+
+
+
+		)
+		(embedded_fonts no)
+
+(symbol "KLM8G1GEME-B041_2_1"
+(rectangle (start -55.88 40.64) (end -35.56 -40.64) (stroke (width 0.254) (type default)) (fill (type background)))
+(text "UNUSED 1/4" (at -45.72 39.37 0) (effects (font (size 0.9144 0.9144))))
+(pin free line (at -58.42 36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A2" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -58.42 31.75 0) (length 2.54) (name "RFU" (effects (font (size 1.016 1.016)))) (number "A7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A9" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "A14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B9" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "B14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C5" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C9" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -58.42 -36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "C14" (effects (font (size 0.9144 0.9144)))))
+(rectangle (start -25.4 40.64) (end -5.08 -40.64) (stroke (width 0.254) (type default)) (fill (type background)))
+(text "UNUSED 2/4" (at -15.24 39.37 0) (effects (font (size 0.9144 0.9144))))
+(pin free line (at -27.94 36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D4" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "D14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E3" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 11.43 0) (length 2.54) (name "RFU" (effects (font (size 1.016 1.016)))) (number "E5" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 8.89 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "E8" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 6.35 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "E9" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 3.81 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "E10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "E14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F3" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 -13.97 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "F10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "F14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G3" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at -27.94 -31.75 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "G10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at -27.94 -36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G13" (effects (font (size 0.9144 0.9144)))))
+(rectangle (start 5.08 40.64) (end 25.4 -40.64) (stroke (width 0.254) (type default)) (fill (type background)))
+(text "UNUSED 3/4" (at 15.24 39.37 0) (effects (font (size 0.9144 0.9144))))
+(pin free line (at 2.54 36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "G14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "H14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "J14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K3" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at 2.54 -3.81 0) (length 2.54) (name "RFU" (effects (font (size 1.016 1.016)))) (number "K6" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at 2.54 -6.35 0) (length 2.54) (name "RFU" (effects (font (size 1.016 1.016)))) (number "K7" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at 2.54 -8.89 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "K10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "K14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "L14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 2.54 -36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M2" (effects (font (size 0.9144 0.9144)))))
+(rectangle (start 35.56 40.64) (end 55.88 -40.64) (stroke (width 0.254) (type default)) (fill (type background)))
+(text "UNUSED 4/4" (at 45.72 39.37 0) (effects (font (size 0.9144 0.9144))))
+(pin free line (at 33.02 36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M9" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 26.67 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "M14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N3" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N6" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N9" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -1.27 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -3.81 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -6.35 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -8.89 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -11.43 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "N14" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -13.97 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P1" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -16.51 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P2" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -19.05 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P7" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -21.59 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P8" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -24.13 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P9" (effects (font (size 0.9144 0.9144)))))
+(pin no_connect line (at 33.02 -26.67 0) (length 2.54) (name "VSF" (effects (font (size 1.016 1.016)))) (number "P10" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -29.21 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P11" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -31.75 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P12" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -34.29 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P13" (effects (font (size 0.9144 0.9144)))))
+(pin free line (at 33.02 -36.83 0) (length 2.54) (name "NC" (effects (font (size 1.016 1.016)))) (number "P14" (effects (font (size 0.9144 0.9144)))))
+)
+)
+)
