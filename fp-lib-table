@@ -10,4 +10,6 @@
   (lib (name "TPS3106")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS3106/TPS3106.pretty")(options "")(descr "TPS3106 project library"))
   (lib (name "TPS62826")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS62826/TPS62826.pretty")(options "")(descr "TPS62826 project library"))
   (lib (name "ZynqDDR")(type "KiCad")(uri "${KIPRJMOD}/libraries/ZynqDDR/ZynqDDR.pretty")(options "")(descr "Zynq XC7Z035 FFG676 BGA footprint"))
+  (lib (name "TLV3011")(type "KiCad")(uri "${KIPRJMOD}/libraries/TLV3011/TLV3011.pretty")(options "")(descr "TI DBV0006A land patterns for TLV3011AIDBVR"))
+  (lib (name "TPS548A28") (type "KiCad") (uri "${KIPRJMOD}/libraries/TPS548A28/TPS548A28.pretty") (options "") (descr "TI RWW0021A footprint for TPS548A28RWWR"))
 )

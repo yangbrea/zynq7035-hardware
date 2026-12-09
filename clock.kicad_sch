@@ -803,6 +803,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 60.96) (xy 68.58 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "394ddb7b-5af5-44c4-afee-d8ad9b1c1fa4")
+	)
+	(wire
+		(pts
 			(xy 105.41 64.77) (xy 109.22 64.77)
 		)
 		(stroke
@@ -903,7 +913,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 60.96) (xy 62.23 60.96)
+			(xy 58.42 60.96) (xy 59.69 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1221,7 +1231,7 @@
 	)
 	(global_label "PS_CLK"
 		(shape output)
-		(at 62.23 60.96 0)
+		(at 68.58 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1231,7 +1241,7 @@
 		)
 		(uuid "f6d09422-dabb-4317-af86-21d551fac620")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 70.1041 60.96 0)
+			(at 76.4541 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1575,6 +1585,85 @@
 			(project "XC7Z035"
 				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/71a3c01e-3e1d-4624-90fa-f1da1f0c4bdd"
 					(reference "R69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 60.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b57487a-695c-4da9-8cda-c468da7b4399")
+		(property "Reference" "R85"
+			(at 61.722 62.992 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 67.056 62.992 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 59.182 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86b871ae-f43a-4c4e-9eb7-003c71288626")
+		)
+		(pin "2"
+			(uuid "dc858728-96c6-4226-a925-f133dfccd468")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/71a3c01e-3e1d-4624-90fa-f1da1f0c4bdd"
+					(reference "R85")
 					(unit 1)
 				)
 			)

@@ -160,6 +160,148 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2888,7 +3030,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "ZynqDDR:Xilinx_FFG676_DDR"
+			(property "Footprint" "Zynq7035:Xilinx_FBG676"
 				(at 5.08 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -16685,16 +16827,6 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 264.16) (xy 273.05 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28094a24-dd23-4cd8-86f7-3646cba1cac2")
-	)
-	(wire
-		(pts
 			(xy 321.31 175.26) (xy 317.5 175.26)
 		)
 		(stroke
@@ -17085,13 +17217,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 264.16) (xy 162.56 264.16)
+			(xy 280.67 264.16) (xy 287.02 264.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "386adf9a-93ce-433b-992e-29b9483c8956")
+		(uuid "386fccf0-641d-416c-a7d5-0423de15b025")
 	)
 	(wire
 		(pts
@@ -17572,6 +17704,16 @@
 			(type default)
 		)
 		(uuid "4c657a45-c99a-4b6b-b5b0-8fd12c36a265")
+	)
+	(wire
+		(pts
+			(xy 270.51 264.16) (xy 275.59 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d15d633-6d1f-4f53-9bf3-839907bf3f08")
 	)
 	(wire
 		(pts
@@ -18785,6 +18927,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 264.16) (xy 163.83 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ad0d74f-57a9-4d7b-805c-75fc15c76a61")
+	)
+	(wire
+		(pts
 			(xy 321.31 193.04) (xy 317.5 193.04)
 		)
 		(stroke
@@ -19592,6 +19744,16 @@
 			(type default)
 		)
 		(uuid "b5e7d0e4-939f-4318-a8a0-2604c4fe0d84")
+	)
+	(wire
+		(pts
+			(xy 168.91 264.16) (xy 173.99 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d06f93-d38f-4a8f-905d-f6b45994671a")
 	)
 	(wire
 		(pts
@@ -23176,7 +23338,7 @@
 	)
 	(global_label "+1V5_DDR_1"
 		(shape passive)
-		(at 273.05 264.16 0)
+		(at 287.02 264.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -23186,7 +23348,7 @@
 		)
 		(uuid "527ce70b-04f9-4448-b8e2-d10146cbc308")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.0643 264.16 0)
+			(at 297.0343 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26705,7 +26867,7 @@
 	)
 	(global_label "+1V5_DDR_2"
 		(shape passive)
-		(at 162.56 264.16 0)
+		(at 173.99 264.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -26715,7 +26877,7 @@
 		)
 		(uuid "b8817737-8897-4577-b007-5e49ab45ff5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.5743 264.16 0)
+			(at 184.0043 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28870,6 +29032,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 278.13 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04bf564b-896f-48d7-9d81-89405f97ed43")
+		(property "Reference" "NT3"
+			(at 278.13 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 278.13 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 278.13 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 278.13 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "57ff874f-4852-4a4c-b950-cba6c326db47")
+		)
+		(pin "1"
+			(uuid "a9af7748-3d75-430f-a2c7-48c2a6872d67")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/ecb2927d-8b75-4aa4-833e-c0e4367f83e5"
+					(reference "NT3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 134.62 252.73 0)
 		(unit 1)
@@ -29698,7 +29940,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 158.75 253.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29709,7 +29951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 155.9052 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -29866,7 +30108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 41.91 234.442 90)
 			(hide yes)
 			(show_name no)
@@ -30592,6 +30834,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "0.1%"
+			(at 259.08 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "489b7d05-eaaa-43f6-957a-912f6008e0ba")
 		)
@@ -31079,6 +31332,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 266.7 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
 			(at 266.7 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -33290,6 +33554,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "0.1%"
+			(at 148.59 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b714e8a9-517f-4aac-b3e1-9189835a4de3")
 		)
@@ -33770,7 +34045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 41.91 231.902 90)
 			(hide yes)
 			(show_name no)
@@ -34075,7 +34350,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 269.24 253.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34086,7 +34361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 266.3952 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -34651,6 +34926,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 156.21 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
 			(at 156.21 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -37826,6 +38112,86 @@
 			(project "XC7Z035"
 				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/ecb2927d-8b75-4aa4-833e-c0e4367f83e5"
 					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 166.37 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd6aed34-c851-411e-9044-7e435eddf433")
+		(property "Reference" "NT4"
+			(at 166.37 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 166.37 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 166.37 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 166.37 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f41a171f-113d-4ab9-bac6-084aba254314")
+		)
+		(pin "1"
+			(uuid "af8d12df-6316-4750-bb3a-1b07f2e56cb1")
+		)
+		(instances
+			(project "XC7Z035"
+				(path "/712f5a8c-1eb5-4079-914b-377c4ee28c7f/ecb2927d-8b75-4aa4-833e-c0e4367f83e5"
+					(reference "NT4")
 					(unit 1)
 				)
 			)

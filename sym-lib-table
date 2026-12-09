@@ -7,4 +7,6 @@
   (lib (name "TPS3106")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS3106/TPS3106.kicad_sym")(options "")(descr "TPS3106 project library"))
   (lib (name "TPS62826")(type "KiCad")(uri "${KIPRJMOD}/libraries/TPS62826/TPS62826.kicad_sym")(options "")(descr "TPS62826 project library"))
   (lib (name "Zynq7035")(type "KiCad")(uri "${KIPRJMOD}/libraries/Zynq7035/Zynq7035.kicad_sym")(options "")(descr "Project Zynq-7035 symbol"))
+  (lib (name "TLV3011")(type "KiCad")(uri "${KIPRJMOD}/libraries/TLV3011/TLV3011.kicad_sym")(options "")(descr "TI TLV3011AIDBVR open-drain comparator imported from Ultra Librarian"))
+  (lib (name "TPS548A28") (type "KiCad") (uri "${KIPRJMOD}/libraries/TPS548A28/TPS548A28.kicad_sym") (options "") (descr "TI TPS548A28RWWR imported from Ultra Librarian"))
 )

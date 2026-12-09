@@ -16,6 +16,8 @@ PCB 中的 30 mm 校徽和对应的 KiCad 封装依照已确认的授权随本�
 
 TPS62826 和 SN74AHCT1G14 工程库使用数据手册引脚表、封装尺寸和本板焊接尺寸重建。TPS3106 工程库使用数据手册引脚表及现有 DBV6 焊盘尺寸。工程保留原有引脚、焊盘编号和板上铜与钢网几何。 [TPS62826](https://www.ti.com/lit/ds/symlink/tps62826.pdf) · [SN74AHCT1G14](https://www.ti.com/lit/ds/symlink/sn74ahct1g14.pdf) · [TPS3106](https://www.ti.com/lit/ds/symlink/tps3106.pdf)
 
+TLV3011 和 TPS548A28 的 KiCad 库源于 TI 器件页面提供的 Ultra Librarian CAD 数据。 [TLV3011](https://www.ti.com/product/TLV3011) · [TPS548A28](https://www.ti.com/product/TPS548A28)
+
 3D 装配需要厂商模型时，可从相应产品页面下载并在本地挂接。参考设计和数据手册可从下列来源获取。
 
 - Hirose FX8 堆叠连接器。 [FX8-100P-SV(71)](https://www.hirose.com/en/product/p/CL0578-0005-7-71) · [FX8-120P-SV(71)](https://www.hirose.com/en/product/p/CL0578-0006-0-71)

@@ -3136,3 +3136,12 @@
   (condition "A.NetName == 'PL_B12_L05_N' || A.NetName == 'PL_B12_L05_P' || A.NetName == 'PL_B12_L06_N' || A.NetName == 'PL_B12_L06_P' || A.NetName == 'PL_B12_L22_N' || A.NetName == 'PL_B12_L22_P' || A.NetName == 'PL_B12_L23_N' || A.NetName == 'PL_B12_L23_P' || A.NetName == 'PL_B12_L24_N' || A.NetName == 'PL_B12_L24_P' || A.NetName == 'PL_B13_L01_N' || A.NetName == 'PL_B13_L01_P' || A.NetName == 'PL_B13_L02_N' || A.NetName == 'PL_B13_L02_P' || A.NetName == 'PL_B13_L03_N' || A.NetName == 'PL_B13_L03_P' || A.NetName == 'PL_B13_L04_N' || A.NetName == 'PL_B13_L04_P' || A.NetName == 'PL_B13_L06_N' || A.NetName == 'PL_B13_L06_P' || A.NetName == 'PL_B13_L09_N' || A.NetName == 'PL_B13_L09_P' || A.NetName == 'PL_B13_L10_N' || A.NetName == 'PL_B13_L10_P' || A.NetName == 'PL_B13_L12_N' || A.NetName == 'PL_B13_L12_P' || A.NetName == 'PL_B13_L19_N' || A.NetName == 'PL_B13_L19_P' || A.NetName == 'PL_B13_L23_N' || A.NetName == 'PL_B13_L23_P' || A.NetName == 'PL_B13_L24_N' || A.NetName == 'PL_B13_L24_P'")
   (constraint length (min 290.01ps) (opt 345ps) (max 399.99ps)))
 # END J1 PL PCB FLIGHT TIME
+
+# BEGIN OUTER GND CLEARANCE FOR DDR, GTX, CLOCK AND BTB SIGNALS
+# Edge-to-edge spacing for same-layer GND fills. Power/ground pins use their existing rules.
+# The outer dielectric is about 0.064 mm. 0.30 mm is a layout separation, not an impedance spec.
+(rule "Outer GND pour to DDR GTX clock and BTB signals"
+  (layer outer)
+  (condition "A.Type == 'Zone' && A.NetName == 'GND' && (B.Type == 'Track' || B.Type == 'Arc') && (B.NetName == 'PS_DDR_*' || B.NetName == 'PL_DDR_*' || B.NetName == 'GTX_B111_*' || B.NetName == 'GTX_B112_*' || B.NetName == 'PS_CLK' || B.NetName == 'Net-(Y2-OUT)' || B.NetName == 'PL_B12_*' || B.NetName == 'PL_B13_*' || B.NetName == 'PL_B35_*' || B.NetName == 'PS_B501_MIO*' || B.NetName == 'PS_POR_B' || B.NetName == 'PS_SRST_B' || B.NetName == 'TCK' || B.NetName == 'TDI' || B.NetName == 'TDO' || B.NetName == 'TMS')")
+  (constraint clearance (min 0.30mm)))
+# END OUTER GND CLEARANCE FOR DDR, GTX, CLOCK AND BTB SIGNALS
