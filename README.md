@@ -16,6 +16,8 @@
 ## 测试内容
 
 工程已在华秋打板验证,测试PLDDR在1866mt/s下,PSDDR在1333mt/s下无误码,eMMC和QSPI均成功识别,能正常固化代码,最新 Gerber 和 Excellon 钻孔文件可从 [Releases](https://github.com/yangbrea/zynq7035-som/releases) 下载。
+<img width="2048" height="1536" alt="qq_pic_merged_1796876485452" src="https://github.com/user-attachments/assets/cb3fa54d-9831-424c-a77a-6df7c43c22ef" />
+
 
 ## 许可
 
