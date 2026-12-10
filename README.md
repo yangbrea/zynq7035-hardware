@@ -1,6 +1,7 @@
 # Zynq-7035 核心板
 
 基于 AMD Zynq-7000 **XC7Z035-2FFG676I** 的八层核心板，PS 和 PL 各连接两颗 DDR3L，板上包含 eMMC、QSPI Flash 和四个 Hirose FX8 板对板连接器。
+一共扇出了两个HR bank和一个1.8V的HP bank(未引出对应bank下的非lvds单端io),完整的PS MIO,以及两个bank的gtx收发器(8 lane),复位和jtag调试引脚.
 
 ## 打开工程
 
@@ -8,6 +9,9 @@
 
 - [层叠、DDR 调长和底板接口](docs/README.md)
 - [当前原理图](XC7Z035.kicad_sch) · [当前 PCB](XC7Z035.kicad_pcb) · [设计规则](XC7Z035.kicad_dru)
+
+## 制板相关
+首次打样使用华秋1080层叠,表面工艺为沉金,过孔采用了盘中孔工艺,使用了+-10%的阻抗管控服务,孔径最小为0.2mm,需要支付小孔费,新用户在华秋有600元的八层板优惠券,合计打样消费928元
 
 ## 测试内容
 
