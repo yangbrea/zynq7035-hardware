@@ -9,10 +9,10 @@
 - [层叠、DDR 调长和底板接口](docs/README.md)
 - [当前原理图](XC7Z035.kicad_sch) · [当前 PCB](XC7Z035.kicad_pcb) · [设计规则](XC7Z035.kicad_dru)
 
-## 设计状态
+## 测试内容
 
-工程处于设计阶段，尚未投板。DDR Net-Tie 分段规则、层叠和底板接口以库内设计文件为准。最新 Gerber 和 Excellon 钻孔文件可从 [Releases](https://github.com/yangbrea/zynq7035-som/releases) 下载。
+工程已在华秋打板验证,测试PLDDR在1866mt/s下,PSDDR在1333mt/s下无误码,eMMC和QSPI均成功识别,能正常固化代码,最新 Gerber 和 Excellon 钻孔文件可从 [Releases](https://github.com/yangbrea/zynq7035-som/releases) 下载。
 
 ## 许可
 
-原创硬件设计、项目自建库和配套设计文档采用 [CERN-OHL-W-2.0](LICENSE)。西安电子科技大学校徽经确认获准随本工程发布，校徽权利归学校所有。第三方库许可、校徽使用范围和厂商资料来源见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+原创硬件设计、项目自建库和配套设计文档采用 [CERN-OHL-W-2.0](LICENSE)。第三方库许可厂商资料来源见 [THIRD_PARTY.md](THIRD_PARTY.md)。
