@@ -9,11 +9,16 @@
 
 - [层叠、DDR 调长和底板接口](docs/README.md)
 - [当前原理图](XC7Z035.kicad_sch) · [当前 PCB](XC7Z035.kicad_pcb) · [设计规则](XC7Z035.kicad_dru)
+- <img width="4266" height="2399" alt="截图 2026-12-10 12-18-37" src="https://github.com/user-attachments/assets/6685af69-6ed9-4bef-a337-9825643045ea" />
+
+- <img width="4266" height="2399" alt="截图 2026-11-20 22-39-59" src="https://github.com/user-attachments/assets/ba650461-65f9-43f1-8219-fcb660d0b635" />
+<img width="4266" height="2399" alt="截图 2026-11-20 22-19-51" src="https://github.com/user-attachments/assets/dad4e2da-71d9-4585-9bcb-1acb2d6b3702" />
+
 
 ## 制板相关
 首次打样使用华秋1080层叠,表面工艺为沉金,过孔采用了盘中孔工艺,使用了+-10%的阻抗管控服务,孔径最小为0.2mm,需要支付小孔费,新用户在华秋有600元的八层板优惠券,合计打样消费928元
 
-## 测试内容
+## 测试
 
 工程已在华秋打板验证,测试PLDDR在1866mt/s下,PSDDR在1333mt/s下无误码,eMMC和QSPI均成功识别,能正常固化代码,最新 Gerber 和 Excellon 钻孔文件可从 [Releases](https://github.com/yangbrea/zynq7035-som/releases) 下载。
 <img width="2048" height="1536" alt="qq_pic_merged_1796876485452" src="https://github.com/user-attachments/assets/cb3fa54d-9831-424c-a77a-6df7c43c22ef" />
