@@ -1,0 +1,11 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "XC7Z035_SOM") (type "KiCad") (uri "${KIPRJMOD}/libraries/XC7Z035_SOM/XC7Z035_SOM.kicad_sym") (options "") (descr "XC7Z035 SOM carrier interface"))
+	(lib (name "UMAX_PCIe") (type "KiCad") (uri "${KIPRJMOD}/libraries/UMAX_PCIe/UMAX_PCIe.kicad_sym") (options "") (descr "UMAX PCIe CEM card connectors"))
+	(lib (name "Carrier_Imported") (type "KiCad") (uri "${KIPRJMOD}/libraries/Carrier_Imported/Carrier_Imported.kicad_sym") (options "") (descr "Imported carrier-board symbols"))
+	(lib (name "KEY") (type "KiCad") (uri "${KIPRJMOD}/libraries/KEY/KEY.kicad_sym") (options "") (descr "Tactile switch KH-6X6X5H-STM"))
+	(lib (name "SD_PUSH") (type "KiCad") (uri "${KIPRJMOD}/libraries/SD_PUSH/SD_PUSH.kicad_sym") (options "") (descr "MicroSD push-push socket"))
+	(lib (name "tps2553") (type "KiCad") (uri "${KIPRJMOD}/libraries/tps2553/tps2553.kicad_sym") (options "") (descr "TI TPS2553DBVR current-limited power switch"))
+	(lib (name "rtl8156e") (type "KiCad") (uri "${KIPRJMOD}/libraries/rtl8156e/rtl8156e.kicad_sym") (options "") (descr "Realtek RTL8211E Gigabit Ethernet PHY"))
+	(lib (name "SN74LVC1G04DBVR") (type "KiCad") (uri "${KIPRJMOD}/libraries/SN74LVC1G04DBVR/SN74LVC1G04DBVR.kicad_sym") (options "") (descr "TI SN74LVC1G04DBVR single inverter"))
+)

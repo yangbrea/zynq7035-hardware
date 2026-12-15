@@ -1,0 +1,117 @@
+(version 1)
+
+# 1. ADV7511 24-bit RGB + CLK/DE/HSYNC/VSYNC (28-bit Source-Synchronous Bank 35 Bus)
+# Includes SOM1 pad die_delay (Vivado XC7Z035 package + Huaqiu 8L SOM PCB/via) + JLC06161H-3313 carrier delay.
+# Target 548 ps +/- 14 ps (534..562 ps, group spread <= 28 ps).
+(rule "HDMI_Bank35_Video_28bit_TotalDelay"
+  (condition "(A.NetName == 'HDMI_G1' || A.NetName == 'HDMI_CLK' || A.NetName == 'HDMI_G0' || A.NetName == 'HDMI_B7' || A.NetName == 'HDMI_B6' || A.NetName == 'HDMI_B5' || A.NetName == 'HDMI_B4' || A.NetName == 'HDMI_B3' || A.NetName == 'HDMI_B2' || A.NetName == 'HDMI_B1' || A.NetName == 'HDMI_B0' || A.NetName == 'HDMI_DE' || A.NetName == 'HDMI_HSYNC' || A.NetName == 'HDMI_VSYNC' || A.NetName == 'HDMI_R7' || A.NetName == 'HDMI_R6' || A.NetName == 'HDMI_R5' || A.NetName == 'HDMI_R4' || A.NetName == 'HDMI_R3' || A.NetName == 'HDMI_R2' || A.NetName == 'HDMI_R1' || A.NetName == 'HDMI_R0' || A.NetName == 'HDMI_G7' || A.NetName == 'HDMI_G6' || A.NetName == 'HDMI_G5' || A.NetName == 'HDMI_G4' || A.NetName == 'HDMI_G3' || A.NetName == 'HDMI_G2')")
+  (constraint length (min 534ps) (opt 548ps) (max 562ps)))
+
+(rule "HDMI_Bank35_Video_28bit_GroupSkew"
+  (condition "(A.NetName == 'HDMI_G1' || A.NetName == 'HDMI_CLK' || A.NetName == 'HDMI_G0' || A.NetName == 'HDMI_B7' || A.NetName == 'HDMI_B6' || A.NetName == 'HDMI_B5' || A.NetName == 'HDMI_B4' || A.NetName == 'HDMI_B3' || A.NetName == 'HDMI_B2' || A.NetName == 'HDMI_B1' || A.NetName == 'HDMI_B0' || A.NetName == 'HDMI_DE' || A.NetName == 'HDMI_HSYNC' || A.NetName == 'HDMI_VSYNC' || A.NetName == 'HDMI_R7' || A.NetName == 'HDMI_R6' || A.NetName == 'HDMI_R5' || A.NetName == 'HDMI_R4' || A.NetName == 'HDMI_R3' || A.NetName == 'HDMI_R2' || A.NetName == 'HDMI_R1' || A.NetName == 'HDMI_R0' || A.NetName == 'HDMI_G7' || A.NetName == 'HDMI_G6' || A.NetName == 'HDMI_G5' || A.NetName == 'HDMI_G4' || A.NetName == 'HDMI_G3' || A.NetName == 'HDMI_G2')")
+  (constraint skew (max 28ps)))
+
+# 2. HDMI TMDS 4 Differential Pairs (U2 -> J9): strict intra-pair skew only (inter-pair unconstrained)
+# +/- 1 ps (~ +/- 0.17 mm on JLC06161H-3313 F.Cu).
+(rule "HDMI_TMDS_IntraPair_Skew"
+  (condition "(A.NetName == 'HDMI_TXC+' || A.NetName == 'HDMI_TXC-' || A.NetName == 'HDMI_TX0+' || A.NetName == 'HDMI_TX0-' || A.NetName == 'HDMI_TX1+' || A.NetName == 'HDMI_TX1-' || A.NetName == 'HDMI_TX2+' || A.NetName == 'HDMI_TX2-')")
+  (constraint skew (min -1ps) (opt 0ps) (max 1ps) (within_diff_pairs)))
+
+# 3. Gigabit Ethernet RGMII TX (6-bit, 125 MHz DDR): independent from RX group
+# Target 540..565 ps (opt 555 ps, group spread <= 25 ps).
+(rule "ETH_RGMII_TX_TotalDelay"
+  (condition "(A.NetName == 'ETH_TXCK' || A.NetName == 'ETH_TXCTL' || A.NetName == 'ETH_TXD0' || A.NetName == 'ETH_TXD1' || A.NetName == 'ETH_TXD2' || A.NetName == 'ETH_TXD3')")
+  (constraint length (min 540ps) (opt 555ps) (max 565ps)))
+
+(rule "ETH_RGMII_TX_GroupSkew"
+  (condition "(A.NetName == 'ETH_TXCK' || A.NetName == 'ETH_TXCTL' || A.NetName == 'ETH_TXD0' || A.NetName == 'ETH_TXD1' || A.NetName == 'ETH_TXD2' || A.NetName == 'ETH_TXD3')")
+  (constraint skew (max 25ps)))
+
+# 4. Gigabit Ethernet RGMII RX (6-bit, 125 MHz DDR): independent from TX group
+# Target 535..560 ps (opt 550 ps, group spread <= 25 ps).
+(rule "ETH_RGMII_RX_TotalDelay"
+  (condition "(A.NetName == 'ETH_RXCK' || A.NetName == 'ETH_RXCTL' || A.NetName == 'ETH_RXD0' || A.NetName == 'ETH_RXD1' || A.NetName == 'ETH_RXD2' || A.NetName == 'ETH_RXD3')")
+  (constraint length (min 535ps) (opt 550ps) (max 560ps)))
+
+(rule "ETH_RGMII_RX_GroupSkew"
+  (condition "(A.NetName == 'ETH_RXCK' || A.NetName == 'ETH_RXCTL' || A.NetName == 'ETH_RXD0' || A.NetName == 'ETH_RXD1' || A.NetName == 'ETH_RXD2' || A.NetName == 'ETH_RXD3')")
+  (constraint skew (max 25ps)))
+
+# 5. Gigabit Ethernet MDI 4 Differential Pairs (U5 -> J13): intra-pair skew <= +/- 2 ps
+(rule "ETH_MDI_IntraPair_Skew"
+  (condition "A.NetName == 'MDI*'")
+  (constraint skew (min -2ps) (opt 0ps) (max 2ps) (within_diff_pairs)))
+
+# 6. USB 2.0 OTG ULPI (12-bit, 60 MHz parallel, excluding OTG_RESETN)
+# Target 455..495 ps (opt 480 ps, group spread <= 40 ps).
+(rule "USB_ULPI_12bit_TotalDelay"
+  (condition "(A.NetName == 'OTG_CLK' || A.NetName == 'OTG_DIR' || A.NetName == 'OTG_STP' || A.NetName == 'OTG_NXT' || A.NetName == 'OTG_DATA0' || A.NetName == 'OTG_DATA1' || A.NetName == 'OTG_DATA2' || A.NetName == 'OTG_DATA3' || A.NetName == 'OTG_DATA4' || A.NetName == 'OTG_DATA5' || A.NetName == 'OTG_DATA6' || A.NetName == 'OTG_DATA7')")
+  (constraint length (min 455ps) (opt 480ps) (max 495ps)))
+
+(rule "USB_ULPI_12bit_GroupSkew"
+  (condition "(A.NetName == 'OTG_CLK' || A.NetName == 'OTG_DIR' || A.NetName == 'OTG_STP' || A.NetName == 'OTG_NXT' || A.NetName == 'OTG_DATA0' || A.NetName == 'OTG_DATA1' || A.NetName == 'OTG_DATA2' || A.NetName == 'OTG_DATA3' || A.NetName == 'OTG_DATA4' || A.NetName == 'OTG_DATA5' || A.NetName == 'OTG_DATA6' || A.NetName == 'OTG_DATA7')")
+  (constraint skew (max 40ps)))
+
+# 7. USB 2.0 Differential Pair (J12 -> U7 -> U6): intra-pair skew <= +/- 2 ps
+(rule "USB_HSD0_IntraPair_Skew"
+  (condition "(A.NetName == 'HSD0+' || A.NetName == 'HSD0-')")
+  (constraint skew (min -2ps) (opt 0ps) (max 2ps) (within_diff_pairs)))
+
+# 8. FMC-LPC 34 Differential Pairs (LA00_CC..LA33, 68 nets, Bank 12/13)
+# Target 833..855 ps (opt 844 ps, shifted ~6 ps after 0.14->0.12mm 100R width update; group spread <= 20 ps unchanged).
+# FMC_CLK0_M2C / FMC_CLK1_M2C are global reference clocks (intra-pair matched only).
+(rule "FMC_LA_34pair_TotalDelay"
+  (condition "A.NetName == 'FMC_LA*'")
+  (constraint length (min 833ps) (opt 844ps) (max 855ps)))
+
+(rule "FMC_LA_34pair_GroupSkew"
+  (condition "A.NetName == 'FMC_LA*'")
+  (constraint skew (max 20ps)))
+
+# 9. FMC-LPC All 36 Differential Pairs (LA00_CC..LA33 + CLK0/1_M2C): intra-pair skew <= +/- 2 ps
+(rule "FMC_36pair_IntraPair_Skew"
+  (condition "(A.NetName == 'FMC_LA*' || A.NetName == 'FMC_CLK*')")
+  (constraint skew (min -2ps) (opt 0ps) (max 2ps) (within_diff_pairs)))
+
+# 10. TPD2E001DRLR (Carrier_Imported:DRL5, SOT-553 0.5mm pitch) fine-pitch routing relaxation
+# Overrides Netclass clearances (Default 0.127mm / DIFF_90R_USB 0.15mm) down to the 0.10mm (~4 mil,
+# safely above JLC 4L 3.5 mil = 0.0889mm) board floor inside/touching all DRL5 footprints (U7, U25, etc.).
+(rule "TPD2E001_DRL5_Courtyard_Clearance"
+  (condition "A.intersectsCourtyard('Carrier_Imported:DRL5*') && B.intersectsCourtyard('Carrier_Imported:DRL5*')")
+  (constraint clearance (min 0.10mm)))
+
+(rule "TPD2E001_DRL5_Pad_Clearance"
+  (condition "A.memberOfFootprint('Carrier_Imported:DRL5*') || B.memberOfFootprint('Carrier_Imported:DRL5*')")
+  (constraint clearance (min 0.10mm)))
+
+(rule "TPD2E001_DRL5_DiffPairGap"
+  (condition "A.intersectsCourtyard('Carrier_Imported:DRL5*') && B.intersectsCourtyard('Carrier_Imported:DRL5*')")
+  (constraint diff_pair_gap (min 0.10mm)))
+
+# 11. High-Speed GTX (Bank 111: SFP0/1, SMA, FMC GTX0, 156.25MHz/GBTCLK0; Bank 112: PCIe x4 & 100MHz REFCLK)
+# Enforces <= +/- 2 ps intra-pair skew on every pre-cap (incl. SOM1 die_delay) and post-cap differential segment.
+(rule "GTX_Bank111_112_IntraPair_Skew"
+  (condition "(A.NetName == '*GTX_B111_*' || A.NetName == '*GTX_B112_*' || A.NetName == '*PCIE_SLOT_REFCLK_*')")
+  (constraint skew (min -2ps) (opt 0ps) (max 2ps) (within_diff_pairs)))
+
+# 12. PCIe Gen2 Post-Cap TX Lanes 0..3 (/PCI-e/PCIE_PET_P0..3 <-> N0..3; ends in digit so paired explicitly)
+(rule "PCIe_PET_Lane0_IntraPair_Skew"
+  (condition "(A.NetName == '/PCI-e/PCIE_PET_P0' || A.NetName == '/PCI-e/PCIE_PET_N0')")
+  (constraint skew (max 2ps)))
+
+(rule "PCIe_PET_Lane1_IntraPair_Skew"
+  (condition "(A.NetName == '/PCI-e/PCIE_PET_P1' || A.NetName == '/PCI-e/PCIE_PET_N1')")
+  (constraint skew (max 2ps)))
+
+(rule "PCIe_PET_Lane2_IntraPair_Skew"
+  (condition "(A.NetName == '/PCI-e/PCIE_PET_P2' || A.NetName == '/PCI-e/PCIE_PET_N2')")
+  (constraint skew (max 2ps)))
+
+(rule "PCIe_PET_Lane3_IntraPair_Skew"
+  (condition "(A.NetName == '/PCI-e/PCIE_PET_P3' || A.NetName == '/PCI-e/PCIE_PET_N3')")
+  (constraint skew (max 2ps)))
+
+# UMAX C-91613 board layout places A11/A12/B11/B12 0.20 mm from the 1.90 mm key notch.
+(rule "J7_PCIe_Key_Notch_Pad_To_Edge"
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('J7') && (A.Pad_Number == 'A11' || A.Pad_Number == 'A12' || A.Pad_Number == 'B11' || A.Pad_Number == 'B12')")
+  (constraint edge_clearance (min 0.20mm)))

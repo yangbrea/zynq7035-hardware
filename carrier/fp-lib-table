@@ -1,0 +1,10 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "XC7Z035_SOM") (type "KiCad") (uri "${KIPRJMOD}/libraries/XC7Z035_SOM/XC7Z035_SOM.pretty") (options "") (descr "XC7Z035 SOM carrier interface"))
+	(lib (name "UMAX_PCIe") (type "KiCad") (uri "${KIPRJMOD}/libraries/UMAX_PCIe/UMAX_PCIe.pretty") (options "") (descr "UMAX PCIe CEM card connectors"))
+	(lib (name "Carrier_Imported") (type "KiCad") (uri "${KIPRJMOD}/libraries/Carrier_Imported/Carrier_Imported.pretty") (options "") (descr "Imported carrier-board footprints"))
+	(lib (name "KEY") (type "KiCad") (uri "${KIPRJMOD}/libraries/KEY/KEY.pretty") (options "") (descr "Tactile switch KH-6X6X5H-STM"))
+	(lib (name "rtl8156") (type "KiCad") (uri "${KIPRJMOD}/libraries/rtl8156e/rtl8156.pretty") (options "") (descr "Realtek RTL8211E QFN-48 footprint"))
+	(lib (name "SN74LVC1G04DBVR") (type "KiCad") (uri "${KIPRJMOD}/libraries/SN74LVC1G04DBVR/SN74LVC1G04DBVR.pretty") (options "") (descr "TI DBV5 footprint"))
+	(lib (name "TPS3106") (type "KiCad") (uri "${KIPRJMOD}/libraries/TPS3106/TPS3106.pretty") (options "") (descr "TI DBV6 SOT-23-6 footprint"))
+)

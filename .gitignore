@@ -1,9 +1,13 @@
 *-backups/
+_restore_backup_*/
+_backup_*/
 .history/
 *.kicad_prl
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *.kicad_pro-bak
+*.bak
+*.net
 ~*.lck
 _autosave-*
 _saved_*
