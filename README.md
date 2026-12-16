@@ -46,6 +46,10 @@
 - **供电**：12 V 输入经 `TPS259474` eFuse 保护与 `TPS56837` 8 A 主 Buck 转 5 V，配合多路 `TPS62826` / `TPS7A2018` 生成 3.3 V、1.8 V 与 FMC `VADJ`。
 - **高速与扩展**：FMC-LPC（Samtec `ASP-134603-04`）、PCIe x4 槽（配 `PI6C557-03B` 100 MHz HCSL 时钟发生器）、双路 SFP+ 光口（配 `TCA9543A` I2C 开关）、HDMI 输出（`ADV7511KSTZ`，Bank 35 1.8 V）。
 - **PS 外设与调试**：千兆以太网（`RTL8211E-VL-CG` + `HR911130A`）、USB 2.0 OTG Type-C（`USB3320C` + `TUSB320` + `TPS2553`）、MicroSD 3.0（`NXS0506GUX` 电平转换）、板载 USB-JTAG（`FT232HL` + `93LC56BT`）、USB-UART（`CP2102N`）、I2C PWM 风扇控制（`EMC2301`）及板载 EEPROM（`AT24C64D`）。
+<img width="1440" height="1080" alt="IMG_20261216_211455" src="https://github.com/user-attachments/assets/ec4511ff-e3af-40bc-8e98-d949b0c05ebf" />
+
+### 已完成的测试
+
 
 ### 打开底板工程
 
