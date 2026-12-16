@@ -26,8 +26,6 @@
 - [核心板工程](som/XC7Z035.kicad_pro) · [原理图](som/XC7Z035.kicad_sch) · [PCB](som/XC7Z035.kicad_pcb) · [设计规则](som/XC7Z035.kicad_dru)
 - [层叠、DDR 调长和底板接口文档](som/docs/README.md)
 
-<img width="4266" height="2399" alt="截图 2026-12-10 12-18-37" src="https://github.com/user-attachments/assets/6685af69-6ed9-4bef-a337-9825643045ea" />
-<img width="4266" height="2399" alt="截图 2026-11-20 22-39-59" src="https://github.com/user-attachments/assets/ba650461-65f9-43f1-8219-fcb660d0b635" />
 <img width="4266" height="2399" alt="截图 2026-11-20 22-19-51" src="https://github.com/user-attachments/assets/dad4e2da-71d9-4585-9bcb-1acb2d6b3702" />
 
 ### 核心板制板与测试
