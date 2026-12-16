@@ -7,7 +7,7 @@
 | 目录 | 工程 | 简介 | 状态 |
 |---|---|---|---|
 | [som/](som/) | [XC7Z035.kicad_pro](som/XC7Z035.kicad_pro) | 八层 Zynq-7035 核心板（PS/PL 双组 DDR3L、eMMC、QSPI Flash、440-pin Hirose FX8 BTB） | 已打板验证 |
-| [carrier/](carrier/) | [XC7Z035_Carrier.kicad_pro](carrier/XC7Z035_Carrier.kicad_pro) | 四层全功能底板（FMC-LPC、PCIe x4、双 SFP+、HDMI、千兆网、USB 2.0 OTG、SD 3.0、板载 JTAG/UART） | 设计阶段，尚未投板 |
+| [carrier/](carrier/) | [XC7Z035_Carrier.kicad_pro](carrier/XC7Z035_Carrier.kicad_pro) | 四层全功能底板（FMC-LPC、PCIe x4、双 SFP+、HDMI、千兆网、USB 2.0 OTG、SD 3.0、板载 JTAG/UART） | 已打板，主要外设已验证 |
 
 两个工程均使用 **KiCad 10.0.8** 创建与维护。标准符号和封装使用 KiCad 10 官方库，工程专用库均通过 `${KIPRJMOD}` 相对路径自动加载。最新 Gerber 和钻孔归档见 [Releases](https://github.com/yangbrea/zynq7035-hardware/releases)。
 
@@ -48,6 +48,23 @@
 
 ### 已完成的测试
 
+以下实板验证基于封装与引脚兼容的 `XC7Z045-2FFG676I` 核心板搭配本底板首版实板完成：
+
+| 测试项 | 状态 | 实测结果 |
+|---|---|---|
+| 板载调试（`FT232HL` / `CP2102N`） | 通过 | USB-JTAG（OpenOCD / Vivado XSDB）与 USB-UART（115200 8N1）正常，可完成 PL 加载与 PetaLinux 控制台交互 |
+| 基础 IO 与板载 I2C | 通过 | 4 颗 PL LED（`D1`–`D4`）与 4 颗 PL 按键（`KEY1`–`KEY4`）正常；PS I2C0 成功识别 `ADV7511`（`0x39`）、`EMC2301`（`0x2F`）、`TCA9543A`（`0x70`）、`AT24C64D`（`0x54`） |
+| HDMI 输出（`ADV7511KSTZ`） | 通过 | EDID 读取与 I2C 配置正常；PetaLinux 下经 PL DMA 稳定输出 **1080p60**（无欠载、无总线错误），完成 1080p30 视频播放及 LVGL 交互界面演示 |
+| USB 2.0 OTG（`USB3320C`） | 通过 | ULPI 识别正常（`0x0424:0x0007`）；Device 高速模式 CDC ACM 双向各 16 MiB 校验 0 错误（合计约 60.5 Mbps）；Host 高速模式正常枚举多级 Hub、读卡器及 USB 电容触控屏（`1a86:e5e3`） |
+| MicroSD（`NXS0506GUX`） | 通过 | 4-bit SD 模式识别 14.5 GiB SDHC 卡，跨扇区读取校验通过，Linux 下可正常挂载读取镜像文件 |
+| 千兆以太网（`RTL8211E-VL-CG`） | 部分通过 | PHY 识别（`0x001cc915`）及 `rgmii-id` 100M/1000M 内部回环 64/64 零误码；直连协商 **1000 Mbps 全双工**，Ping 0 丢包（平均 RTT 约 0.3–0.4 ms），`iperf3` 单向实测约 800 Mbps（板端收）/ 681 Mbps（板端发），高负载双向并发存在部分重传与 RX 错误待进一步优化 |
+| GTX 参考时钟（`Y5` / `U15`） | 通过 | 以 200 MHz 基准计频：Bank 111 SFP/SMA 时钟 `Y5`（156.25 MHz）实测 **156.25128 MHz**（+8.19 ppm）；Bank 112 PCIe 时钟 `U15` `CLK0`（100 MHz）实测 **99.99856 MHz**（−14.40 ppm） |
+| GTX SMA 外部回环（`J15`–`J18`） | 通过 | 两根 50 Ω 同轴线回环 Bank 111 通道 3，**3.125 Gb/s**（CPLL、PRBS15、关闭内部回环）稳定锁定，6383 万字窗口 0 错误、0 失锁 |
+| 双路 SFP+ 互连（`J5` / `J6`） | 通过（DAC） | 经 `TCA9543A` 正常读取两端 0.5 m 无源 DAC（`SFP-10G-CU0.5M`）`A0h` EEPROM；双向对传在 **1.25 Gb/s**（PRBS15）和 **10.3125 Gb/s**（QPLL、PRBS31）均通过，10.3125 Gb/s 连续 3×10 s 双方向累计约 **6.20×10¹¹ bit** 0 错误字、0 失锁 |
+| HR Bank / FMC-LPC 引脚复测 | 通过 | 对经 `J1`/`J2` 引出的 HR Bank 12/13 共 96 路 IO（覆盖 FMC-LPC `LA` 信号）完成 570 次逐脚驱动与 4560 对引脚邻线检查，复测 0 异常、0 耦合 |
+
+- **已知硬件说明**：当前底板 `J5`、`J6` 的 18/19 脚（`TX_N`/`TX_P`）与标准 SFP+ 模块定义极性相反，FPGA 侧启用 GTX `TXPOLARITY`（或数据取反）即可补偿。
+- **待测项**：PCIe x4 协议链路（当前仅测 FPGA 侧 100 MHz 参考时钟）、FMC-LPC 外接子卡与 `VADJ` 带载切换、SFP+ 有源光模块（光电转换与 `TX_DIS` 禁发）、以及 `EMC2301` 风扇 PWM 调速/测速（当前仅完成 I2C 识别）。
 
 ### 打开底板工程
 
